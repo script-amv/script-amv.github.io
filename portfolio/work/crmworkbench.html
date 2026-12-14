@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CRM Workbench — case study · Dmitrii Shostak</title>
+<meta name="description" content="Case study: the CRM Workbench portal, designed from prototype to live page.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://script-amv.github.io/portfolio/work/crmworkbench.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dmitrii Shostak">
+<meta property="og:title" content="CRM Workbench — case study · Dmitrii Shostak">
+<meta property="og:description" content="Case study: the CRM Workbench portal, designed from prototype to live page.">
+<meta property="og:url" content="https://script-amv.github.io/portfolio/work/crmworkbench.html">
+<meta property="og:image" content="https://script-amv.github.io/portfolio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://script-amv.github.io/portfolio/assets/og.png">
+<link rel="preload" href="../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../index.html" aria-label="Dmitrii Shostak, home"><i aria-hidden="true"></i><span class="full">Dmitrii Shostak</span><span class="ds" aria-hidden="true">DS</span></a>
+<nav class="nav" aria-label="Primary">
+<a href="../index.html#work">Work</a><a href="../index.html#approach">Approach</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a>
+</nav>
+<span class="mono jst">Tokyo · JST</span>
+</div></header>
+<main id="main" class="case">
+<div class="wrap">
+<div class="case-head">
+<a class="crumb" href="../index.html#work">← Selected work</a>
+<h1>CRM Workbench</h1>
+<p class="hook">One account, billing and runtime behind every ZSetup integration.</p>
+<dl class="metabar">
+<div><dt class="label">Role</dt><dd>Design, prototype to live page</dd></div>
+<div><dt class="label">Company</dt><dd>ZSetup</dd></div>
+<div><dt class="label">Type</dt><dd>Portal</dd></div>
+<div><dt class="label">Live site</dt><dd><a class="visit" href="https://crmworkbench.com" target="_blank" rel="noopener">crmworkbench.com ↗</a></dd></div>
+<div><dt class="label">Workflow</dt><dd>Figma · Claude Code · Claude Design</dd></div>
+</dl>
+</div>
+<figure class="cap case-hero"><div class="shot"><img src="../assets/shots/crmworkbench-desktop-hero.webp" srcset="../assets/shots/crmworkbench-desktop-hero-800.webp 800w, ../assets/shots/crmworkbench-desktop-hero.webp 1600w" sizes="(min-width:1220px) 1180px, 100vw" width="1600" height="1000" alt="Desktop first screen of crmworkbench.com: centred headline &quot;Connect your tools to Zoho CRM in minutes.&quot; with small tool icons inline, a dark Browse extensions button and the top of the extensions catalog." decoding="async" fetchpriority="high"></div><figcaption>The first screen of crmworkbench.com as shipped; the catalog heading begins below the buttons.</figcaption></figure>
+
+<section><div class="cols"><h2 class="label" style="font-weight:400">Context &amp; goal</h2><div class="body"><p>CRM Workbench is the portal behind ZSetup's integrations. It has to work as a catalog for people choosing an integration, and as the front door to the account where each one is managed.</p><p>The goal-first question was how fast a visitor can go from a tool they use to an installed extension. The page answers with a catalog on the home page, one repeated path for every integration, and plans stated per integration.</p></div></div></section>
+
+<section><p class="label" style="margin-bottom:32px">Key decisions</p>
+<div class="decision"><div class="txt"><p class="label"><b>Decision 01</b></p><h3>A catalog with statuses and filters</h3><p>"Extensions for Zoho CRM" lists each integration as a card: name, category, one-line description, platform and a status tag such as "In development" or "Coming soon". Category filters (Conversation intelligence, Enrichment, Accounting, Support and more) and search sit above.</p><p>Cards that are not yet open carry honest actions, "Get early access" or "Join the waitlist", so the catalog can grow without implying anything is live that is not.</p></div>
+<figure class="cap"><div class="shot"><img src="../assets/shots/crmworkbench-detail-01-integrations.webp" width="1400" height="1044" alt="The Extensions for Zoho CRM catalog on crmworkbench.com: category filter pills above a grid of six integration cards for Gong, Calendly, Clay, QuickBooks Online, QuickBooks and Twilio SMS, each with a status tag." loading="lazy" decoding="async"></div><figcaption><b>The catalog.</b> Status, category and next action are visible on every card without opening it.</figcaption></figure></div>
+<div class="decision flip"><div class="txt"><p class="label"><b>Decision 02</b></p><h3>Three steps from catalog to sync</h3><p>"The same path for every integration": find an extension, install it from Zoho Marketplace, manage it in your dashboard. The page repeats one pattern for all of them, so a visitor learns the process once.</p><p>The numbered steps also describe the portal's job: discovery in the marketplace, management in one dashboard.</p></div>
+<figure class="cap"><div class="shot"><img src="../assets/shots/crmworkbench-detail-02-how-it-works.webp" width="1400" height="553" alt="Section &quot;Three steps from catalog to sync.&quot; with three numbered columns: Find an extension, Install from Zoho Marketplace, Manage it in your dashboard." loading="lazy" decoding="async"></div><figcaption><b>One path.</b> Three numbered steps with plain verbs and no diagram.</figcaption></figure></div>
+<div class="decision"><div class="txt"><p class="label"><b>Decision 03</b></p><h3>Three plans per integration</h3><p>Pricing is shown per integration with Starter, Growth and Business plans and a short checklist: free to install from Zoho Marketplace, prices indicative until an integration opens, fees from the other tool are separate.</p><p>Stating the caveats beside the numbers keeps the page honest while the catalog is still filling.</p></div>
+<figure class="cap"><div class="shot"><img src="../assets/shots/crmworkbench-detail-03-pricing.webp" width="1400" height="663" alt="Section &quot;Three plans per integration.&quot; with a checklist on the left and a card on the right listing Starter, Growth and Business plans with indicative monthly prices." loading="lazy" decoding="async"></div><figcaption><b>Pricing with caveats.</b> The label "indicative prices" travels with the numbers.</figcaption></figure></div>
+</section>
+
+<section><div class="cols"><h2 class="label" style="font-weight:400">Desktop and mobile</h2><div class="body">
+<div class="pair">
+<figure class="cap"><div class="shot"><img src="../assets/shots/crmworkbench-desktop-hero.webp" srcset="../assets/shots/crmworkbench-desktop-hero-800.webp 800w, ../assets/shots/crmworkbench-desktop-hero.webp 1600w" sizes="(min-width:900px) 520px, 100vw" width="1600" height="1000" alt="Desktop first screen of crmworkbench.com: centred headline &quot;Connect your tools to Zoho CRM in minutes.&quot; with small tool icons inline, a dark Browse extensions button and the top of the extensions catalog." decoding="async" loading="lazy"></div><figcaption>Desktop, 1600px wide.</figcaption></figure>
+<figure class="cap m"><div class="shot"><img src="../assets/shots/crmworkbench-mobile-hero.webp" srcset="../assets/shots/crmworkbench-mobile-hero-390.webp 390w, ../assets/shots/crmworkbench-mobile-hero.webp 780w" sizes="(min-width:700px) 340px, 60vw" width="780" height="1688" alt="Mobile first screen of crmworkbench.com with the headline, description, a dark Browse extensions button and a Go to dashboard button." decoding="async" loading="lazy"></div><figcaption>Mobile, single column.</figcaption></figure>
+</div>
+<p style="margin-top:20px">The same first-screen content reflows to one column, and the primary action stays reachable without scrolling.</p>
+<div class="also"><p class="label"><b>●</b> Also built · build work</p><p>I also built the portal behind every integration: one account, billing and runtime. Free marketplace listings drive discovery, and paid usage runs on ZSetup's own site. That is build and engineering work, separate from the page design above.</p></div>
+</div></div></section>
+
+<section><div class="cols"><h2 class="label" style="font-weight:400">Outcome</h2><div class="body"><ul class="outcome"><li>The portal is live at crmworkbench.com.</li><li>It ships in the shared product-family system: Manrope, ink #15171C, 12px radii.</li><li>One person took it from prototype to live page, with no handoff.</li></ul>
+<p style="margin-top:20px"><a class="btn" href="https://crmworkbench.com" target="_blank" rel="noopener">Visit crmworkbench.com ↗</a></p></div></div></section>
+
+<nav class="pn" aria-label="Case studies"><a href="devtools.html" rel="prev"><span class="label">← Previous</span><span class="t">Zoho CRM DevTools</span></a><a href="zsetup.html" rel="next"><span class="label">Next →</span><span class="t">ZSetup</span></a></nav>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p>Dmitrii Shostak · Tokyo · © 2026</p>
+<p>Set in Manrope, the typeface of the product family it shows.</p>
+</div></footer>
+</body>
+</html>

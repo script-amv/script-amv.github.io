@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeadFilter AI — case study · Dmitrii Shostak</title>
+<meta name="description" content="Case study: the landing page for LeadFilter AI, designed from prototype to live page.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://script-amv.github.io/portfolio/work/leadfilter.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dmitrii Shostak">
+<meta property="og:title" content="LeadFilter AI — case study · Dmitrii Shostak">
+<meta property="og:description" content="Case study: the landing page for LeadFilter AI, designed from prototype to live page.">
+<meta property="og:url" content="https://script-amv.github.io/portfolio/work/leadfilter.html">
+<meta property="og:image" content="https://script-amv.github.io/portfolio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://script-amv.github.io/portfolio/assets/og.png">
+<link rel="preload" href="../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../index.html" aria-label="Dmitrii Shostak, home"><i aria-hidden="true"></i><span class="full">Dmitrii Shostak</span><span class="ds" aria-hidden="true">DS</span></a>
+<nav class="nav" aria-label="Primary">
+<a href="../index.html#work">Work</a><a href="../index.html#approach">Approach</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a>
+</nav>
+<span class="mono jst">Tokyo · JST</span>
+</div></header>
+<main id="main" class="case">
+<div class="wrap">
+<div class="case-head">
+<a class="crumb" href="../index.html#work">← Selected work</a>
+<h1>LeadFilter AI</h1>
+<p class="hook">Explains AI lead screening through a verdict and reasons for every inquiry.</p>
+<dl class="metabar">
+<div><dt class="label">Role</dt><dd>Design, prototype to live page</dd></div>
+<div><dt class="label">Company</dt><dd>ZSetup</dd></div>
+<div><dt class="label">Type</dt><dd>Landing page</dd></div>
+<div><dt class="label">Live site</dt><dd><a class="visit" href="https://leadfilter.zsetup.com" target="_blank" rel="noopener">leadfilter.zsetup.com ↗</a></dd></div>
+<div><dt class="label">Workflow</dt><dd>Figma · Claude Code · Claude Design</dd></div>
+</dl>
+</div>
+<figure class="cap case-hero"><div class="shot"><img src="../assets/shots/leadfilter-desktop-hero.webp" srcset="../assets/shots/leadfilter-desktop-hero-800.webp 800w, ../assets/shots/leadfilter-desktop-hero.webp 1600w" sizes="(min-width:1220px) 1180px, 100vw" width="1600" height="1000" alt="Desktop first screen of leadfilter.zsetup.com: headline &quot;Screen inbound leads before they hit your pipeline.&quot;, two buttons, and the top of a check-history table with likely_legit and likely_spam verdicts." decoding="async" fetchpriority="high"></div><figcaption>The first screen of leadfilter.zsetup.com as shipped, with the verdict table already rising into view.</figcaption></figure>
+
+<section><div class="cols"><h2 class="label" style="font-weight:400">Context &amp; goal</h2><div class="body"><p>LeadFilter AI is a screening API for inbound leads. Its landing page has to explain, quickly, what happens to a message: it gets a verdict and a reason, and nothing is deleted on its own.</p><p>Working goal-first, I let that explanation set the structure. The page opens on a working table, moves to the three verdicts, then the one request that produces them, and ends on plans.</p></div></div></section>
+
+<section><p class="label" style="margin-bottom:32px">Key decisions</p>
+<div class="decision"><div class="txt"><p class="label"><b>Decision 01</b></p><h3>A live check-history table on the first screen</h3><p>Under the headline, a table of sample messages shows the product's output as the product shows it: message, verdict (likely_legit, needs_review, likely_spam), score and time. Tabs for "Check history" and "Test console" make it feel like the real dashboard.</p><p>Later, "Operational visibility, in one place." returns to the same view, now with API keys and business context, so the first-screen promise is paid off.</p></div>
+<figure class="cap"><div class="shot"><img src="../assets/shots/leadfilter-detail-05-dashboard.webp" width="1400" height="1064" alt="The LeadFilter dashboard mock on the landing page, with a sidebar (Check history, Test console, API keys, Business context, Usage and billing), verdict counts and a table of messages with coloured verdict tags." loading="lazy" decoding="async"></div><figcaption><b>The dashboard view.</b> Same table language as the hero, extended with verdict counts and a sidebar.</figcaption></figure></div>
+<div class="decision flip"><div class="txt"><p class="label"><b>Decision 02</b></p><h3>Three verdicts. Never a black box.</h3><p>The section is built as three lanes, one per verdict: "Looks real.", "Not sure yet." and "Almost certainly junk.". Each lane ends in an action: route to your CRM, send to a review queue, hold or archive.</p><p>The page says plainly that needs_review is a feature, not a fallback. It frames the middle lane as the point of the product.</p></div>
+<figure class="cap"><div class="shot"><img src="../assets/shots/leadfilter-detail-02-triage.webp" width="1400" height="889" alt="Section &quot;Three verdicts. Never a black box.&quot; with three cards labelled likely_legit, needs_review and likely_spam, each with a short description and a routing action." loading="lazy" decoding="async"></div><figcaption><b>Three lanes.</b> Colour-coded tags match the table above, so the vocabulary learned in the hero carries through.</figcaption></figure></div>
+<div class="decision"><div class="txt"><p class="label"><b>Decision 03</b></p><h3>The API response, shown as it comes back</h3><p>"A response shape you can route on." puts a curl request and the JSON it returns (request id, score, verdict, confidence, reason) in a dark code panel, with short notes on how a form, CRM or automation would use it.</p><p>For a developer reader the response is the pitch. Pricing follows as three plans, Starter, Growth and Business, based on lead checks, with a 14-day Growth trial offered in the hero microcopy.</p></div>
+<figure class="cap"><div class="shot"><img src="../assets/shots/leadfilter-detail-04-api.webp" width="1400" height="719" alt="Section &quot;A response shape you can route on.&quot; with a dark code panel showing a curl request and a JSON response containing score, verdict, confidence and reason." loading="lazy" decoding="async"></div><figcaption><b>Request and response.</b> The dark code panel stands out against the light page.</figcaption></figure></div>
+</section>
+
+<section><div class="cols"><h2 class="label" style="font-weight:400">Desktop and mobile</h2><div class="body">
+<div class="pair">
+<figure class="cap"><div class="shot"><img src="../assets/shots/leadfilter-desktop-hero.webp" srcset="../assets/shots/leadfilter-desktop-hero-800.webp 800w, ../assets/shots/leadfilter-desktop-hero.webp 1600w" sizes="(min-width:900px) 520px, 100vw" width="1600" height="1000" alt="Desktop first screen of leadfilter.zsetup.com: headline &quot;Screen inbound leads before they hit your pipeline.&quot;, two buttons, and the top of a check-history table with likely_legit and likely_spam verdicts." decoding="async" loading="lazy"></div><figcaption>Desktop, 1600px wide.</figcaption></figure>
+<figure class="cap m"><div class="shot"><img src="../assets/shots/leadfilter-mobile-hero.webp" srcset="../assets/shots/leadfilter-mobile-hero-390.webp 390w, ../assets/shots/leadfilter-mobile-hero.webp 780w" sizes="(min-width:700px) 340px, 60vw" width="780" height="1688" alt="Mobile first screen of leadfilter.zsetup.com with the headline, two buttons, trial microcopy and the start of the check-history table." decoding="async" loading="lazy"></div><figcaption>Mobile, single column.</figcaption></figure>
+</div>
+<p style="margin-top:20px">The same first-screen content reflows to one column, and the primary action stays reachable without scrolling.</p>
+
+</div></div></section>
+
+<section><div class="cols"><h2 class="label" style="font-weight:400">Outcome</h2><div class="body"><ul class="outcome"><li>The page is live at leadfilter.zsetup.com.</li><li>It ships in the shared product-family system: Manrope, ink #15171C, 12px radii.</li><li>One person took it from prototype to live page, with no handoff.</li></ul>
+<p style="margin-top:20px"><a class="btn" href="https://leadfilter.zsetup.com" target="_blank" rel="noopener">Visit leadfilter.zsetup.com ↗</a></p></div></div></section>
+
+<nav class="pn" aria-label="Case studies"><a href="askincrm.html" rel="prev"><span class="label">← Previous</span><span class="t">Zoho CRM AI</span></a><a href="devtools.html" rel="next"><span class="label">Next →</span><span class="t">Zoho CRM DevTools</span></a></nav>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p>Dmitrii Shostak · Tokyo · © 2026</p>
+<p>Set in Manrope, the typeface of the product family it shows.</p>
+</div></footer>
+</body>
+</html>
