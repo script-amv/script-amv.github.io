@@ -3,78 +3,267 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>Zoho CRM DevTools — case study · Dmitrii Shostak</title>
-<meta name="description" content="Case study: the product site for Zoho CRM DevTools, designed from prototype to live page.">
-<meta name="color-scheme" content="light dark">
+<meta name="description" content="Case study: the product site for Zoho CRM DevTools, a Chrome extension for the Deluge editor with a free tier and paid plans. Three design decisions on measured captures of the live page.">
 <link rel="canonical" href="https://script-amv.github.io/portfolio/work/devtools.html">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Dmitrii Shostak">
+<meta property="og:type" content="article">
 <meta property="og:title" content="Zoho CRM DevTools — case study · Dmitrii Shostak">
-<meta property="og:description" content="Case study: the product site for Zoho CRM DevTools, designed from prototype to live page.">
+<meta property="og:description" content="An interactive editor demo on the first screen, one clear free-to-paid line, one accent inside the family system.">
 <meta property="og:url" content="https://script-amv.github.io/portfolio/work/devtools.html">
 <meta property="og:image" content="https://script-amv.github.io/portfolio/assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://script-amv.github.io/portfolio/assets/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/tokens.css">
 <link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="../index.html" aria-label="Dmitrii Shostak, home"><i aria-hidden="true"></i><span class="full">Dmitrii Shostak</span><span class="ds" aria-hidden="true">DS</span></a>
-<nav class="nav" aria-label="Primary">
-<a href="../index.html#work">Work</a><a href="../index.html#approach">Approach</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a>
-</nav>
-<span class="mono jst">Tokyo · JST</span>
-</div></header>
-<main id="main" class="case">
-<div class="wrap">
-<div class="case-head">
-<a class="crumb" href="../index.html#work">← Selected work</a>
-<h1>Zoho CRM DevTools</h1>
-<p class="hook">Presents a Chrome extension for developers, with free and Pro tiers.</p>
-<dl class="metabar">
-<div><dt class="label">Role</dt><dd>Design, prototype to live page</dd></div>
-<div><dt class="label">Company</dt><dd>ZSetup</dd></div>
-<div><dt class="label">Type</dt><dd>Product site</dd></div>
-<div><dt class="label">Live site</dt><dd><a class="visit" href="https://devtools.zsetup.com" target="_blank" rel="noopener">devtools.zsetup.com ↗</a></dd></div>
-<div><dt class="label">Workflow</dt><dd>Figma · Claude Code · Claude Design</dd></div>
-</dl>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="hdr__brand" href="../index.html"><span class="hdr__logo" aria-hidden="true">DS</span>Dmitrii Shostak</a>
+    <nav class="hdr__nav" id="nav" aria-label="Primary">
+      <ul>
+        <li><a href="../index.html#work" aria-current="true">Work</a></li>
+        <li><a href="../index.html#system">System</a></li>
+        <li><a href="../index.html#how">How I work</a></li>
+        <li><a href="../index.html#earlier">Earlier</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li class="hdr__nav-extra"><a href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a></li>
+      </ul>
+    </nav>
+    <div class="hdr__actions">
+      <a class="btn btn--ghost btn--sm" href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a>
+      <a class="btn btn--ink btn--sm" href="mailto:dmitshostak@gmail.com">Email me</a>
+      <button class="hdr__menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+        <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap" style="padding-top:32px">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html#work">← All work</a><span>Sheet 03 / 05</span></nav>
+
+  <div class="grid" style="margin-top:32px;align-items:start">
+    <div class="span-7">
+      <h1 class="display">Zoho CRM DevTools</h1>
+      <p class="lead" style="margin-top:20px">Presents a Chrome extension for developers, with a free tier and paid plans.</p>
+      <p class="case-meta"><span class="case-meta__type">Product site</span><a class="case-meta__live" href="https://devtools.zsetup.com/" rel="noopener" target="_blank"><span class="live-dot" aria-hidden="true"></span>devtools.zsetup.com ↗</a><span class="case-meta__cap">captured 14 Dec 2026</span></p>
+    </div>
+  </div>
+
+  <figure class="plate" style="margin-top:56px">
+    <div class="plate__media">
+      <img src="../assets/shots/devtools/desktop-hero-1600.webp" srcset="../assets/shots/devtools/desktop-hero-800.webp 800w, ../assets/shots/devtools/desktop-hero-1600.webp 1600w" sizes="(min-width:1336px) 1240px, calc(100vw - 2 * var(--margin))" width="1600" height="1000" alt="devtools.zsetup.com desktop first screen: the headline “A better Deluge editor, inside Zoho CRM.”, a blue Add to Chrome button, a See how it works button, and below them an interactive editor demo with a theme switcher and two toggles." fetchpriority="high">
+    </div>
+    <figcaption class="plate__cap"><span>devtools.zsetup.com · first screen · 1440×900 · captured 14 Dec 2026</span></figcaption>
+  </figure>
 </div>
-<figure class="cap case-hero"><div class="shot"><img src="../assets/shots/devtools-desktop-hero.webp" srcset="../assets/shots/devtools-desktop-hero-800.webp 800w, ../assets/shots/devtools-desktop-hero.webp 1600w" sizes="(min-width:1220px) 1180px, 100vw" width="1600" height="1000" alt="Desktop first screen of devtools.zsetup.com: headline &quot;A better Deluge editor, inside Zoho CRM.&quot;, a blue Add to Chrome button and the top of a dark code editor demo." decoding="async" fetchpriority="high"></div><figcaption>The first screen of devtools.zsetup.com as shipped, with the editor demo beginning under the buttons.</figcaption></figure>
 
-<section><div class="cols"><h2 class="label" style="font-weight:400">Context &amp; goal</h2><div class="body"><p>Zoho CRM DevTools is a Chrome extension that restyles the Deluge editor inside Zoho CRM. The reader is a developer, so the page should let them try the product before installing it.</p><p>The goal-first brief was a short path from "what is this?" to "Add to Chrome". The demo does the explaining, the buttons stay in view, and pricing is stated as plainly as the features.</p></div></div></section>
-
-<section><p class="label" style="margin-bottom:32px">Key decisions</p>
-<div class="decision"><div class="txt"><p class="label"><b>Decision 01</b></p><h3>An interactive editor demo in the hero</h3><p>Below the headline sits a working Deluge editor with a theme switcher (VS Code Dark, VS Code Light, GitHub Light, GitHub Dark, One Dark Pro, Monokai Pro and Tokyo Night) and toggles for indent guides and enhanced highlighting.</p><p>The sample function is labelled "Example only", and the page says the extension changes how the editor looks, not what you write.</p></div>
-<figure class="cap"><div class="shot"><img src="../assets/shots/devtools-crop-editor.webp" width="1200" height="600" alt="Close-up of the hero demo on devtools.zsetup.com: an Example tab, a Theme dropdown set to VS Code Dark, two toggles, and a dark code editor showing a Deluge function with syntax highlighting." loading="lazy" decoding="async"></div><figcaption><b>The hero demo.</b> The page shows the product itself: switch a theme, flip a toggle, see the editor change.</figcaption></figure></div>
-<div class="decision flip"><div class="txt"><p class="label"><b>Decision 02</b></p><h3>Free for the editor. Paid for exports.</h3><p>The pricing section leads with the rule instead of the grid: every editor feature is free with no account, and paid plans (Plus, Pro, Max) are for exports. The plan cards sit above a separate Free row.</p><p>Plus starts with a 14-day free trial, no card required. Saying so near the buttons lowers the risk of the click.</p></div>
-<figure class="cap"><div class="shot"><img src="../assets/shots/devtools-detail-02-pricing.webp" width="1400" height="1135" alt="Pricing section &quot;Free for the editor. Paid for exports.&quot; with three plan cards, Plus, Pro (highlighted with a blue button) and Max, and a Free row beneath." loading="lazy" decoding="async"></div><figcaption><b>Tiers.</b> Pro is picked out with a blue button and border.</figcaption></figure></div>
-<div class="decision"><div class="txt"><p class="label"><b>Decision 03</b></p><h3>A blue accent inside the shared system</h3><p>The product swaps its primary button from ink to blue, a product accent, while the typeface, ink colour and 12px radius stay shared with the rest of the family. It reads as its own product and still belongs.</p><p>The path is short: "Install it, open a function, pick a theme." Three numbered steps, no account step.</p></div>
-<figure class="cap"><div class="shot"><img src="../assets/shots/devtools-detail-01-how-it-works.webp" width="1400" height="627" alt="Section &quot;Install it, open a function, pick a theme.&quot; with three numbered steps: install from the Chrome Web Store, open a Deluge function in Zoho CRM, pick a theme in the editor settings." loading="lazy" decoding="async"></div><figcaption><b>Three steps.</b> The install path is spelled out in the same card pattern the other product sites use.</figcaption></figure></div>
+<section class="wrap" style="padding-top:64px" aria-labelledby="goal-h">
+  <div class="goal">
+    <h2 class="label" id="goal-h">Goal</h2>
+    <p class="goal__text">Present a Chrome extension for developers, with a free tier and paid plans: show an interactive editor demo at once, keep the free start obvious, make the upgrade clear.</p>
+    <ol class="goal__nav">
+      <li><a href="#d1"><span class="balloon" aria-hidden="true">1</span>An interactive editor demo instead of a screenshot</a></li>
+      <li><a href="#d2"><span class="balloon" aria-hidden="true">2</span>Free for the editor, paid for exports</a></li>
+      <li><a href="#d3"><span class="balloon" aria-hidden="true">3</span>One accent, inside the family</a></li>
+    </ol>
+  </div>
 </section>
 
-<section><div class="cols"><h2 class="label" style="font-weight:400">Desktop and mobile</h2><div class="body">
-<div class="pair">
-<figure class="cap"><div class="shot"><img src="../assets/shots/devtools-desktop-hero.webp" srcset="../assets/shots/devtools-desktop-hero-800.webp 800w, ../assets/shots/devtools-desktop-hero.webp 1600w" sizes="(min-width:900px) 520px, 100vw" width="1600" height="1000" alt="Desktop first screen of devtools.zsetup.com: headline &quot;A better Deluge editor, inside Zoho CRM.&quot;, a blue Add to Chrome button and the top of a dark code editor demo." decoding="async" loading="lazy"></div><figcaption>Desktop, 1600px wide.</figcaption></figure>
-<figure class="cap m"><div class="shot"><img src="../assets/shots/devtools-mobile-hero.webp" srcset="../assets/shots/devtools-mobile-hero-390.webp 390w, ../assets/shots/devtools-mobile-hero.webp 780w" sizes="(min-width:700px) 340px, 60vw" width="780" height="1688" alt="Mobile first screen of devtools.zsetup.com with the headline, a blue Add to Chrome button, a See how it works button and the start of the editor demo." decoding="async" loading="lazy"></div><figcaption>Mobile, single column.</figcaption></figure>
-</div>
-<p style="margin-top:20px">The same first-screen content reflows to one column, and the primary action stays reachable without scrolling.</p>
+<section class="wrap" style="padding-top:96px" aria-labelledby="dec-h">
+  <h2 class="label sheet-h sheet-h--rule" id="dec-h">Three decisions</h2>
 
-</div></div></section>
+  <article class="decision" id="d1" aria-labelledby="d1-h">
+    <div class="decision__media">
+      <figure class="zoom" style="--cx:.41;--cy:.627;--cw:.46;--ch:.106;--ar:1.6">
+        <div class="zoom__view">
+          <div class="zoom__canvas">
+            <img src="../assets/shots/devtools/desktop-hero-1600.webp" srcset="../assets/shots/devtools/desktop-hero-800.webp 800w, ../assets/shots/devtools/desktop-hero-1600.webp 1600w, ../assets/shots/devtools/desktop-hero-2880.webp 2880w" sizes="(min-width:960px) 1440px, 760px" width="1600" height="1000" alt="Detail of the interactive editor demo on devtools.zsetup.com: a Theme dropdown set to VS Code Dark, and Indent guides and Enhanced highlighting toggles, both on." loading="lazy">
+            <div class="marks" aria-hidden="true">
+              <span class="mark" style="--x:.4304;--y:.644;--w:.161;--h:.04"><span class="mark__n">1a</span></span>
+              <span class="mark" style="--x:.6053;--y:.644;--w:.2398;--h:.04"><span class="mark__n">1b</span></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="plate__cap"><span>devtools.zsetup.com · editor demo, detail · 1:1</span><span>captured 14 Dec 2026</span></figcaption>
+      </figure>
+    </div>
+    <div class="decision__body">
+      <p class="decision__k"><span class="balloon" aria-hidden="true">1</span><span class="label">Decision 01 of 03</span></p>
+      <h3 class="h3" id="d1-h">An interactive editor demo instead of a screenshot</h3>
+      <dl class="decision__dl">
+        <div><dt>Decision</dt><dd>Under the buttons sits an interactive Deluge editor demo, labelled “Example”, with a theme switcher <span class="balloon" aria-hidden="true">1a</span> and two toggles <span class="balloon" aria-hidden="true">1b</span>: Indent guides and Enhanced highlighting. The page’s note says Off “shows an approximation of Zoho’s own token colours under the same theme”.</dd></div>
+        <div><dt>Why</dt><dd>The free extension mostly changes how the editor looks, so I put a demo where a developer can try a theme before installing. The page then shows what the extension does instead of only describing it.</dd></div>
+        <div><dt>Trade-off</dt><dd>The demo sits below the headline and buttons, so on a 900px screen only the first lines of code show. The code is the page’s example, not the visitor’s own.</dd></div>
+      </dl>
+    </div>
+  </article>
 
-<section><div class="cols"><h2 class="label" style="font-weight:400">Outcome</h2><div class="body"><ul class="outcome"><li>The site is live at devtools.zsetup.com.</li><li>It ships in the same design system as the rest of the family, with blue as the one product-level change.</li><li>One person took it from prototype to live page, with no handoff.</li></ul>
-<p style="margin-top:20px"><a class="btn" href="https://devtools.zsetup.com" target="_blank" rel="noopener">Visit devtools.zsetup.com ↗</a></p></div></div></section>
+  <article class="decision" id="d2" aria-labelledby="d2-h">
+    <div class="decision__media">
+      <figure class="zoom" style="--cx:.105;--cy:.335;--cw:.525;--ch:.43;--ar:1.235">
+        <div class="zoom__view">
+          <div class="zoom__canvas">
+            <img src="../assets/shots/devtools/section-pricing-1400.webp" srcset="../assets/shots/devtools/section-pricing-700.webp 700w, ../assets/shots/devtools/section-pricing-1400.webp 1400w, ../assets/shots/devtools/section-pricing-2520.webp 2520w" sizes="(min-width:960px) 1440px, 760px" width="1400" height="1134" alt="Detail of devtools.zsetup.com pricing: the Plus card with Start 14-day free trial and Export all functions, and the Pro card with Choose Pro and Automation Map marked Coming soon." loading="lazy">
+            <div class="marks" aria-hidden="true">
+              <span class="mark" style="--x:.1181;--y:.3494;--w:.2454;--h:.407"><span class="mark__n">2a</span></span>
+              <span class="mark" style="--x:.3773;--y:.3494;--w:.2454;--h:.407"><span class="mark__n">2b</span></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="plate__cap"><span>devtools.zsetup.com · pricing, detail</span><span>captured 14 Dec 2026</span></figcaption>
+      </figure>
+    </div>
+    <div class="decision__body">
+      <p class="decision__k"><span class="balloon" aria-hidden="true">2</span><span class="label">Decision 02 of 03</span></p>
+      <h3 class="h3" id="d2-h">Free for the editor, paid for exports</h3>
+      <dl class="decision__dl">
+        <div><dt>Decision</dt><dd>The heading states the split. Three cards follow, Plus, Pro and Max. Plus <span class="balloon" aria-hidden="true">2a</span> offers “Export all functions” and a 14-day free trial; Pro <span class="balloon" aria-hidden="true">2b</span> is the emphasised card. Beneath them a Free strip says the editor features stay free, with no account, and repeats Add to Chrome.</dd></div>
+        <div><dt>Why</dt><dd>The heading and the hero line say “free” before any price, and the heading names the paid line in one word, “exports”, so installing does not depend on the price table.</dd></div>
+        <div><dt>Trade-off</dt><dd>Free sits below the paid cards, so a reader scanning the cards meets prices first, and four tiers take more reading than free and paid. The emphasised Pro card <span class="balloon" aria-hidden="true">2b</span> adds only Automation Map, which the page marks “Coming soon”.</dd></div>
+      </dl>
+    </div>
+  </article>
 
-<nav class="pn" aria-label="Case studies"><a href="leadfilter.html" rel="prev"><span class="label">← Previous</span><span class="t">LeadFilter AI</span></a><a href="crmworkbench.html" rel="next"><span class="label">Next →</span><span class="t">CRM Workbench</span></a></nav>
-</div>
+  <article class="decision" id="d3" aria-labelledby="d3-h">
+    <div class="decision__media">
+      <figure class="zoom" style="--cx:.745;--cy:0;--cw:.185;--ch:.078;--ar:1.6">
+        <div class="zoom__view">
+          <div class="zoom__canvas">
+            <img src="../assets/shots/devtools/desktop-hero-1600.webp" srcset="../assets/shots/devtools/desktop-hero-800.webp 800w, ../assets/shots/devtools/desktop-hero-1600.webp 1600w, ../assets/shots/devtools/desktop-hero-2880.webp 2880w" sizes="(min-width:960px) 1440px, 1900px" width="1600" height="1000" alt="Detail: the blue Add to Chrome button in the header, beside Login." loading="lazy">
+            <div class="marks" aria-hidden="true">
+              <span class="mark mark--override" style="--x:.7908;--y:.0172;--w:.0911;--h:.0444"><span class="mark__n">3a</span></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="plate__cap"><span>header · dashed = override</span></figcaption>
+      </figure>
+      <figure class="zoom" style="--cx:.36;--cy:.46;--cw:.28;--ch:.092;--ar:1.6;margin-top:16px">
+        <div class="zoom__view">
+          <div class="zoom__canvas">
+            <img src="../assets/shots/devtools/desktop-hero-1600.webp" srcset="../assets/shots/devtools/desktop-hero-800.webp 800w, ../assets/shots/devtools/desktop-hero-1600.webp 1600w, ../assets/shots/devtools/desktop-hero-2880.webp 2880w" sizes="(min-width:960px) 1440px, 1250px" width="1600" height="1000" alt="Detail: the blue Add to Chrome button with an arrow, beside the white See how it works button." loading="lazy">
+            <div class="marks" aria-hidden="true">
+              <span class="mark mark--override" style="--x:.3756;--y:.4768;--w:.1232;--h:.0556"><span class="mark__n">3b</span></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="plate__cap"><span>first screen · dashed = override</span><span>captured 14 Dec 2026</span></figcaption>
+      </figure>
+    </div>
+    <div class="decision__body">
+      <p class="decision__k"><span class="balloon" aria-hidden="true">3</span><span class="label">Decision 03 of 03</span></p>
+      <h3 class="h3" id="d3-h">One accent, inside the family</h3>
+      <dl class="decision__dl">
+        <div><dt>Decision</dt><dd>Add to Chrome is blue, <code>#2757C8</code>, in the header <span class="balloon" aria-hidden="true">3a</span> and under the headline <span class="balloon" aria-hidden="true">3b</span>, and the same blue fills Choose Pro in the pricing. It is the one override here. Manrope, ink <code>#15171C</code> and the 12px radius are the family’s own.</dd></div>
+        <div><dt>Why</dt><dd>Installing is the main action this page asks for, so I gave it its own colour. I kept everything else shared, so DevTools stays part of the product family.</dd></div>
+        <div><dt>Trade-off</dt><dd>The family’s primary action is ink. One blue button is an exception the system has to carry and explain, and it weakens the rule that every product shares one primary.</dd></div>
+      </dl>
+    </div>
+  </article>
+</section>
+
+<section class="band" style="margin-top:96px;padding-block:64px" aria-labelledby="pair-h">
+  <div class="wrap">
+    <div class="pair pair--phone">
+      <figure class="plate plate--phone">
+        <div class="plate__media"><img src="../assets/shots/devtools/mobile-hero-390.webp" srcset="../assets/shots/devtools/mobile-hero-390.webp 390w, ../assets/shots/devtools/mobile-hero-780.webp 780w" sizes="300px" width="390" height="844" alt="devtools.zsetup.com first screen on a phone: the headline, a full-width blue Add to Chrome button, a See how it works button, and the start of the editor demo." loading="lazy"></div>
+        <figcaption class="plate__cap"><span>mobile · 390×844</span></figcaption>
+      </figure>
+      <div class="pair__text">
+        <h2 class="label" id="pair-h">On a phone</h2>
+        <p class="note">The order holds: headline, one sentence, the blue Add to Chrome button at full width, See how it works, the free line, then the editor demo with its theme and toggles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:96px" aria-labelledby="sys-h">
+  <h2 class="label sheet-h" id="sys-h">In the system</h2>
+  <div class="inherits">
+    <div class="inherits__group">
+      <h3 class="label">Inherits</h3>
+      <ul class="chips" role="list">
+        <li class="chip">Manrope 700 headlines</li>
+        <li class="chip">Ink <code>#15171C</code></li>
+        <li class="chip">12px radius buttons</li>
+        <li class="chip">Header: logo · nav · one action</li>
+        <li class="chip">Lowercase section eyebrows</li>
+        <li class="chip">Hero: headline · sub · two buttons · microcopy</li>
+      </ul>
+    </div>
+    <div class="inherits__group">
+      <h3 class="label">Overrides / adds</h3>
+      <ul class="chips" role="list">
+        <li class="chip chip--override">Blue <code>#2757C8</code> primary action</li>
+        <li class="chip chip--override">Interactive editor demo in the hero</li>
+        <li class="chip chip--override">Pricing with a Free strip</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="label sheet-h" id="res-h" style="margin-top:56px">Result</h2>
+  <div class="result-wrap">
+    <ul class="result" role="list">
+      <li class="result__live"><span><span class="live">Live</span> at <a href="https://devtools.zsetup.com/">devtools.zsetup.com ↗</a></span></li>
+      <li>One page carries the interactive editor demo, pricing from Free to Max, an FAQ and a contact block</li>
+      <li>In the shared family system, with one deliberate override: the blue #2757C8 primary action</li>
+      <li>One owner from prototype to live page — no handoff</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap" style="padding-block:96px" aria-label="Next">
+  <nav class="next" aria-label="More sheets">
+    <a class="next__prev" href="leadfilter.html"><span class="next__k">← Sheet 02 / 05</span><span class="next__t">LeadFilter AI</span></a>
+    <a class="next__next" href="crmworkbench.html"><span class="next__k">Sheet 04 / 05 →</span><span class="next__t">CRM Workbench</span></a>
+  </nav>
+</section>
 </main>
-<footer class="site-footer"><div class="wrap">
-<p>Dmitrii Shostak · Tokyo · © 2026</p>
-<p>Set in Manrope, the typeface of the product family it shows.</p>
-</div></footer>
+
+<section class="close" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="close__grid">
+      <div>
+        <p class="eyebrow">contact</p>
+        <h2 class="h2" id="close-h" style="margin-top:16px">Hiring for web, product, marketing design or design engineering?</h2>
+      </div>
+      <div>
+        <div class="close__email">
+          <a href="mailto:dmitshostak@gmail.com">dmitshostak@gmail.com</a>
+          <button class="btn btn--on-ink btn--sm" type="button" data-copy="dmitshostak@gmail.com" hidden><span data-copy-label>Copy email</span></button>
+        </div>
+        <p class="close__links"><a href="https://www.linkedin.com/in/script-amv">LinkedIn ↗</a><a href="https://github.com/script-amv">GitHub ↗</a><a href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__grid">
+      <div>
+        <p class="ftr__name">Dmitrii Shostak</p>
+        <p class="ftr__role">Web &amp; product designer · Tokyo</p>
+        <p class="note" style="margin-top:16px;max-width:40ch">Set in Manrope — the typeface of the product family it shows.</p>
+      </div>
+      <nav aria-label="Sections">
+        <p class="label" style="margin-bottom:8px">Sections</p>
+        <ul class="ftr__list"><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#system">System</a></li><li><a href="../index.html#how">How I work</a></li><li><a href="../index.html#about">About</a></li></ul>
+      </nav>
+      <div>
+        <p class="label" style="margin-bottom:8px">Contact</p>
+        <ul class="ftr__list"><li><a href="mailto:dmitshostak@gmail.com">dmitshostak@gmail.com</a></li><li><a href="https://www.linkedin.com/in/script-amv">LinkedIn ↗</a></li><li><a href="https://github.com/script-amv">GitHub ↗</a></li><li><a href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a></li></ul>
+      </div>
+    </div>
+    <p class="ftr__bottom"><span>© 2026 Dmitrii Shostak</span><span>Tokyo · English · <span lang="ja">日本語</span> (JLPT N1)</span></p>
+  </div>
+</footer>
 </body>
 </html>

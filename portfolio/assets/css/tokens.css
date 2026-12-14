@@ -1,0 +1,131 @@
+/* ==========================================================================
+   tokens.css — Dmitrii Shostak portfolio ("member six")
+   The product family's own system: Manrope, ink #15171C, 12px radii,
+   warm band #F7F6F2. Custom properties + the three self-hosted faces.
+   Fluid sizes interpolate between a 390px and a 1440px viewport.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Manrope";
+  src: url("../fonts/manrope-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---- Colour -------------------------------------------------------- */
+  --paper: #F7F6F2;        /* the family's section band */
+  --sheet: #FFFFFF;        /* page, plates, cards */
+  --ink: #15171C;          /* text, primary button — 17.9:1 on white */
+  --ink-2: #4A4D55;        /* secondary text — 8.5:1 white, 7.8:1 paper */
+  --ink-3: #696C74;        /* meta text, >= 13px only — 5.3:1 white, 4.9:1 paper */
+  --rule: #D8D6CF;         /* hairlines, plate edges (never text) */
+  --rule-2: #E4E2DA;       /* quieter hairlines */
+  --mark: #C2361A;         /* vermilion: decision marks, trace boxes, focus ring ONLY */
+  --live: #2F8F5B;         /* the dot, always next to the word "live" */
+  --live-text: #256B43;    /* the word "live" — 6.4:1 on white */
+  --devtools-blue: #2757C8;/* data only: DevTools' CTA override */
+  --ink-hover: #2A2D35;
+
+  /* ---- Type ---------------------------------------------------------- */
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-ja: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", "Meiryo", sans-serif;
+
+  /*                 390px            → 1440px                               */
+  --fs-display: clamp(2.75rem, 2.3786rem + 1.5238vw, 3.75rem);   /* 44 → 60 */
+  --fs-h2:      clamp(1.875rem, 1.6429rem + 0.9524vw, 2.5rem);   /* 30 → 40 */
+  --fs-h3:      clamp(1.5rem, 1.4071rem + 0.381vw, 1.75rem);     /* 24 → 28 */
+  --fs-lead:    clamp(1.0625rem, 1.016rem + 0.1905vw, 1.1875rem);/* 17 → 19 */
+  --fs-body:    clamp(1rem, 0.9768rem + 0.0952vw, 1.0625rem);    /* 16 → 17 */
+  --fs-note:    0.9375rem;                                        /* 15 */
+  --fs-mono:    clamp(0.75rem, 0.7268rem + 0.0952vw, 0.8125rem);  /* 12 → 13 */
+
+  --lh-display: 0.95;
+  --lh-h2: 1.06;
+  --lh-h3: 1.12;
+  --lh-lead: 1.55;
+  --lh-body: 1.6;
+  --lh-note: 1.5;
+  --lh-label: 1.4;
+  --lh-spec: 1.5;
+
+  --tr-display: -0.045em;
+  --tr-h2: -0.035em;
+  --tr-h3: -0.025em;
+  --tr-label: 0.06em;
+
+  --measure: 66ch;
+
+  /* ---- Space (4 8 12 16 24 32 48 64 96 128) -------------------------- */
+  --s4: 4px;
+  --s8: 8px;
+  --s12: 12px;
+  --s16: 16px;
+  --s24: 24px;
+  --s32: 32px;
+  --s48: 48px;
+  --s64: 64px;
+  --s96: 96px;
+  --s128: 128px;
+
+  /* ---- Radii --------------------------------------------------------- */
+  --r-plate: 0;
+  --r-btn: 12px;           /* the family's button radius */
+  --r-card: 16px;
+  --r-pill: 999px;
+
+  /* ---- Layout -------------------------------------------------------- */
+  --wrap: 1240px;          /* max content width */
+  --margin: 20px;          /* 20 mobile → 48 desktop (set below) */
+  --gutter: 16px;          /* 16 mobile → 24 desktop */
+  --cols: 12;
+  --hdr-h: 64px;
+  --section-y: var(--s64); /* 64 mobile → 96 desktop */
+
+  /* ---- Motion -------------------------------------------------------- */
+  --dur-btn: 150ms;        /* buttons: colour only (+ scale .98 on press) */
+  --dur-trace: 240ms;      /* trace boxes draw in */
+  --dur-nav: 200ms;        /* nav underline */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+
+  /* ---- Elevation (used sparingly: header only) ----------------------- */
+  --hairline-shadow: 0 1px 0 var(--rule-2);
+}
+
+@media (min-width: 640px) {
+  :root {
+    --margin: 32px;
+    --gutter: 24px;
+  }
+}
+@media (min-width: 960px) {
+  :root {
+    --margin: 48px;
+    --section-y: var(--s96);
+    --hdr-h: 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-btn: 0ms;
+    --dur-trace: 0ms;
+    --dur-nav: 0ms;
+  }
+}

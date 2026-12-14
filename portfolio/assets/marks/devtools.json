@@ -1,0 +1,527 @@
+{
+ "slug": "devtools",
+ "url": "https://devtools.zsetup.com/",
+ "captured": "2026-12-14",
+ "images": {
+  "desktop-hero": {
+   "src": "shots/devtools/desktop-hero-2880.webp",
+   "w": 1440,
+   "h": 900,
+   "srcset": [
+    "shots/devtools/desktop-hero-800.webp 800w",
+    "shots/devtools/desktop-hero-1600.webp 1600w",
+    "shots/devtools/desktop-hero-2880.webp 2880w"
+   ]
+  },
+  "desktop-full": {
+   "src": "shots/devtools/desktop-full-1600.webp",
+   "w": 1440,
+   "h": 7000,
+   "srcset": [
+    "shots/devtools/desktop-full-800.webp 800w",
+    "shots/devtools/desktop-full-1600.webp 1600w"
+   ]
+  },
+  "section-product": {
+   "src": "shots/devtools/section-product-1400.webp",
+   "w": 1440,
+   "h": 2313,
+   "srcset": [
+    "shots/devtools/section-product-700.webp 700w",
+    "shots/devtools/section-product-1400.webp 1400w"
+   ],
+   "h2": "The Deluge editor, with the rough edges sanded."
+  },
+  "section-how-it-works": {
+   "src": "shots/devtools/section-how-it-works-1400.webp",
+   "w": 1440,
+   "h": 643,
+   "srcset": [
+    "shots/devtools/section-how-it-works-700.webp 700w",
+    "shots/devtools/section-how-it-works-1400.webp 1400w"
+   ],
+   "h2": "Install it, open a function, pick a theme."
+  },
+  "section-pricing": {
+   "src": "shots/devtools/section-pricing-2520.webp",
+   "w": 1440,
+   "h": 1166,
+   "srcset": [
+    "shots/devtools/section-pricing-700.webp 700w",
+    "shots/devtools/section-pricing-1400.webp 1400w",
+    "shots/devtools/section-pricing-2520.webp 2520w"
+   ],
+   "h2": "Free for the editor. Paid for exports."
+  },
+  "section-faq": {
+   "src": "shots/devtools/section-faq-1400.webp",
+   "w": 1440,
+   "h": 780,
+   "srcset": [
+    "shots/devtools/section-faq-700.webp 700w",
+    "shots/devtools/section-faq-1400.webp 1400w"
+   ],
+   "h2": "Before you install"
+  },
+  "section-contact": {
+   "src": "shots/devtools/section-contact-1400.webp",
+   "w": 1440,
+   "h": 636,
+   "srcset": [
+    "shots/devtools/section-contact-700.webp 700w",
+    "shots/devtools/section-contact-1400.webp 1400w"
+   ],
+   "h2": "Talk to a person."
+  },
+  "section-start": {
+   "src": "shots/devtools/section-start-1400.webp",
+   "w": 1440,
+   "h": 518,
+   "srcset": [
+    "shots/devtools/section-start-700.webp 700w",
+    "shots/devtools/section-start-1400.webp 1400w"
+   ],
+   "h2": "Make the editor you live in a better place to work."
+  },
+  "mobile-hero": {
+   "src": "shots/devtools/mobile-hero-780.webp",
+   "w": 390,
+   "h": 844,
+   "srcset": [
+    "shots/devtools/mobile-hero-390.webp 390w",
+    "shots/devtools/mobile-hero-780.webp 780w"
+   ],
+   "thumb": {
+    "src": "shots/devtools/mobile-hero-thumb.webp",
+    "srcset": [
+     "shots/devtools/mobile-hero-thumb.webp 96w",
+     "shots/devtools/mobile-hero-thumb-2x.webp 192w"
+    ],
+    "w": 96
+   }
+  },
+  "mobile-full": {
+   "src": "shots/devtools/mobile-full-780.webp",
+   "w": 390,
+   "h": 5200,
+   "srcset": [
+    "shots/devtools/mobile-full-390.webp 390w",
+    "shots/devtools/mobile-full-780.webp 780w"
+   ]
+  }
+ },
+ "marks": {
+  "desktop-hero": {
+   "header": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.08,
+    "label": "Header: Zoho CRM DevTools What it does How it works Pricing FAQ Cont"
+   },
+   "h1": {
+    "x": 0.23333333333333334,
+    "y": 0.16,
+    "w": 0.5333333333333333,
+    "h": 0.14788194444444444,
+    "label": "H1: A better Deluge editor, inside Zoho CRM."
+   },
+   "primary-cta": {
+    "x": 0.37557508680555557,
+    "y": 0.4767708333333333,
+    "w": 0.12317708333333334,
+    "h": 0.05555555555555555,
+    "label": "Primary CTA: Add to Chrome"
+   },
+   "secondary-cta": {
+    "x": 0.5070855034722223,
+    "y": 0.4767708333333333,
+    "w": 0.11733940972222222,
+    "h": 0.05555555555555555,
+    "label": "Secondary CTA: See how it works"
+   },
+   "demo": {
+    "x": 0.1451388888888889,
+    "y": 0.6356597222222222,
+    "w": 0.7097222222222223,
+    "h": 0.3643402777777778,
+    "label": "Theme VS Code Dark VS Code Light GitHub Light GitHub Dark One Dark Pro Monokai P"
+   },
+   "theme": {
+    "x": 0.4304253472222222,
+    "y": 0.6439930555555555,
+    "w": 0.16098090277777777,
+    "h": 0.04,
+    "label": "Theme VS Code Dark VS Code Light GitHub Light GitHub Dark One Dark Pro Monokai P"
+   },
+   "switches": {
+    "x": 0.6052951388888889,
+    "y": 0.6439930555555555,
+    "w": 0.23984375,
+    "h": 0.04,
+    "label": "Indent guides Enhanced highlighting Off shows an approximation of Zoho's own tok"
+   },
+   "header-cta": {
+    "x": 0.7908311631944445,
+    "y": 0.017222222222222222,
+    "w": 0.09111328125,
+    "h": 0.044444444444444446,
+    "label": "Add to Chrome"
+   },
+   "hdr": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.08,
+    "label": "Zoho CRM DevTools What it does How it works Pricing FAQ Contact Login Add to Chr"
+   }
+  },
+  "desktop-full": {
+   "header": {
+    "x": 0,
+    "y": 0.0034285714285714284,
+    "w": 1,
+    "h": 0.010285714285714285,
+    "label": "Header: Zoho CRM DevTools What it does How it works Pricing FAQ Cont"
+   },
+   "h1": {
+    "x": 0.23333333333333334,
+    "y": 0.03428571428571429,
+    "w": 0.5333333333333333,
+    "h": 0.019013392857142857,
+    "label": "H1: A better Deluge editor, inside Zoho CRM."
+   },
+   "primary-cta": {
+    "x": 0.37557508680555557,
+    "y": 0.07501339285714285,
+    "w": 0.12317708333333334,
+    "h": 0.007142857142857143,
+    "label": "Primary CTA: Add to Chrome"
+   },
+   "secondary-cta": {
+    "x": 0.5070855034722223,
+    "y": 0.07501339285714285,
+    "w": 0.11733940972222222,
+    "h": 0.007142857142857143,
+    "label": "Secondary CTA: See how it works"
+   },
+   "h2-1": {
+    "x": 0.1181,
+    "y": 0.19815625,
+    "w": 0.4666666666666667,
+    "h": 0.014191964285714285,
+    "label": "H2: The Deluge editor, with the rough edges sanded."
+   },
+   "h2-2": {
+    "x": 0.1181,
+    "y": 0.5285625,
+    "w": 0.4666666666666667,
+    "h": 0.014191964285714285,
+    "label": "H2: Install it, open a function, pick a theme."
+   },
+   "h2-3": {
+    "x": 0.2667,
+    "y": 0.62046875,
+    "w": 0.4666666666666667,
+    "h": 0.014191964285714285,
+    "label": "H2: Free for the editor. Paid for exports."
+   },
+   "h2-4": {
+    "x": 0.1181,
+    "y": 0.7870178571428571,
+    "w": 0.4666666666666667,
+    "h": 0.007095982142857143,
+    "label": "H2: Before you install"
+   },
+   "h2-5": {
+    "x": 0.2667,
+    "y": 0.8983995535714285,
+    "w": 0.4666666666666667,
+    "h": 0.007095982142857143,
+    "label": "H2: Talk to a person."
+   },
+   "h2-6": {
+    "x": 0.2333,
+    "y": 0.9846383928571428,
+    "w": 0.5333333333333333,
+    "h": 0.014808035714285715,
+    "label": "H2: Make the editor you live in a better place to work."
+   }
+  },
+  "section-product": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.06226100852456975,
+    "w": 0.4666666666666667,
+    "h": 0.042953069900088375,
+    "label": "H2: The Deluge editor, with the rough edges sanded."
+   },
+   "h3-1": {
+    "x": 0.14097222222222222,
+    "y": 0.1942819100639732,
+    "w": 0.34791666666666665,
+    "h": 0.012106307213110784,
+    "label": "H3: Theme packs"
+   },
+   "h3-2": {
+    "x": 0.14097222222222222,
+    "y": 0.4277606920311097,
+    "w": 0.34791666666666665,
+    "h": 0.012106307213110784,
+    "label": "H3: Indent guides"
+   },
+   "h3-3": {
+    "x": 0.14097222222222222,
+    "y": 0.6082743799408866,
+    "w": 0.34791666666666665,
+    "h": 0.012106307213110784,
+    "label": "H3: Deluge syntax highlighting"
+   },
+   "h3-4": {
+    "x": 0.14097222222222222,
+    "y": 0.797975890289185,
+    "w": 0.34791666666666665,
+    "h": 0.012106307213110784,
+    "label": "H3: Search All Functions"
+   }
+  },
+  "section-how-it-works": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.22383048571215397,
+    "w": 0.4666666666666667,
+    "h": 0.15441777649282498,
+    "label": "H2: Install it, open a function, pick a theme."
+   },
+   "h3-1": {
+    "x": 0.11805555555555555,
+    "y": 0.5772086939491158,
+    "w": 0.23448350694444445,
+    "h": 0.04352259444402994,
+    "label": "H3: Install from the Chrome Web Store"
+   },
+   "h3-2": {
+    "x": 0.39212239583333336,
+    "y": 0.5772086939491158,
+    "w": 0.21504991319444444,
+    "h": 0.08704518888805989,
+    "label": "H3: Open a Deluge function in Zoho CRM"
+   },
+   "h3-3": {
+    "x": 0.6467556423611112,
+    "y": 0.5772086939491158,
+    "w": 0.2351779513888889,
+    "h": 0.04352259444402994,
+    "label": "H3: Pick a theme in the editor settings"
+   }
+  },
+  "section-pricing": {
+   "h2": {
+    "x": 0.26666666666666666,
+    "y": 0.12351566761933844,
+    "w": 0.4666666666666667,
+    "h": 0.08521187225735175,
+    "label": "H2: Free for the editor. Paid for exports."
+   },
+   "h3-1": {
+    "x": 0.13819444444444445,
+    "y": 0.3742728443942757,
+    "w": 0.20508897569444445,
+    "h": 0.02058594460322307,
+    "label": "H3: Plus"
+   },
+   "h3-2": {
+    "x": 0.39745008680555555,
+    "y": 0.3742728443942757,
+    "w": 0.20508897569444445,
+    "h": 0.02058594460322307,
+    "label": "H3: Pro"
+   },
+   "h3-3": {
+    "x": 0.6567057291666667,
+    "y": 0.3742728443942757,
+    "w": 0.20509982638888888,
+    "h": 0.02058594460322307,
+    "label": "H3: Max"
+   },
+   "h3-4": {
+    "x": 0.1326388888888889,
+    "y": 0.7881361056882396,
+    "w": 0.023524305555555555,
+    "h": 0.02058594460322307,
+    "label": "H3: Free"
+   },
+   "btn-1": {
+    "x": 0.13819444444444445,
+    "y": 0.555686481210179,
+    "w": 0.20508897569444445,
+    "h": 0.04288738459004807,
+    "label": "Button: Start 14-day free trial"
+   },
+   "btn-2": {
+    "x": 0.39745008680555555,
+    "y": 0.555686481210179,
+    "w": 0.20508897569444445,
+    "h": 0.04288738459004807,
+    "label": "Button: Choose Pro"
+   },
+   "btn-3": {
+    "x": 0.6567057291666667,
+    "y": 0.555686481210179,
+    "w": 0.20509982638888888,
+    "h": 0.04288738459004807,
+    "label": "Button: Choose Max"
+   },
+   "btn-4": {
+    "x": 0.7340277777777777,
+    "y": 0.7967135826062491,
+    "w": 0.13333333333333333,
+    "h": 0.04288738459004807,
+    "label": "Button: Add to Chrome"
+   },
+   "tiers": {
+    "x": 0.11805555555555555,
+    "y": 0.3493981613320478,
+    "w": 0.7638888888888888,
+    "h": 0.40700127975955613,
+    "label": "Plus Try it free for 14 days. No usage limits $9 for the first month, then $23 p"
+   },
+   "tier-plus": {
+    "x": 0.11805555555555555,
+    "y": 0.3493981613320478,
+    "w": 0.24536675347222223,
+    "h": 0.40700127975955613,
+    "label": "Plus Try it free for 14 days. No usage limits $9 for the first month, then $23 p"
+   },
+   "tier-pro": {
+    "x": 0.3773111979166667,
+    "y": 0.3493981613320478,
+    "w": 0.24536675347222223,
+    "h": 0.40700127975955613,
+    "label": "Pro For people who live in Deluge. No usage limits $35 for the first month, then"
+   },
+   "tier-max": {
+    "x": 0.6365668402777778,
+    "y": 0.3493981613320478,
+    "w": 0.24537760416666668,
+    "h": 0.40700127975955613,
+    "label": "Max The top tier, backing the project. No usage limits $99 for the first month, "
+   },
+   "free-strip": {
+    "x": 0.11805555555555555,
+    "y": 0.7701234041604194,
+    "w": 0.7638888888888888,
+    "h": 0.09606774148170767,
+    "label": "Free $0 Permanent, no account needed Theme packs, indent guides, Deluge syntax h"
+   }
+  },
+  "section-faq": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.18469305041094203,
+    "w": 0.4666666666666667,
+    "h": 0.06370868134292369,
+    "label": "H2: Before you install"
+   }
+  },
+  "section-contact": {
+   "h2": {
+    "x": 0.26666666666666666,
+    "y": 0.2265319221233592,
+    "w": 0.4666666666666667,
+    "h": 0.07814073138348078,
+    "label": "H2: Talk to a person."
+   },
+   "btn-1": {
+    "x": 0.28958333333333336,
+    "y": 0.6712138886092198,
+    "w": 0.42083333333333334,
+    "h": 0.10068085427704854,
+    "label": "Button: support@zsetup.com Copy"
+   }
+  },
+  "section-start": {
+   "h2": {
+    "x": 0.23333333333333334,
+    "y": 0.2163598992381041,
+    "w": 0.5333333333333333,
+    "h": 0.200241569691069,
+    "label": "H2: Make the editor you live in a better place to work."
+   },
+   "btn-1": {
+    "x": 0.38935546875,
+    "y": 0.5711442540992474,
+    "w": 0.10651041666666666,
+    "h": 0.09658924073129647,
+    "label": "Button: Add to Chrome"
+   }
+  },
+  "mobile-hero": {
+   "header": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.07582938388625593,
+    "label": "Header: Add to Chrome"
+   },
+   "h1": {
+    "x": 0.041025641025641026,
+    "y": 0.15165876777251186,
+    "w": 0.9179487179487179,
+    "h": 0.14784508293838863,
+    "label": "H1: A better Deluge editor, inside Zoho CRM."
+   },
+   "primary-cta": {
+    "x": 0.041025641025641026,
+    "y": 0.49855598341232227,
+    "w": 0.9179487179487179,
+    "h": 0.05924170616113744,
+    "label": "Primary CTA: Add to Chrome"
+   },
+   "secondary-cta": {
+    "x": 0.041025641025641026,
+    "y": 0.5720156990521327,
+    "w": 0.9179487179487179,
+    "h": 0.05924170616113744,
+    "label": "Secondary CTA: See how it works"
+   }
+  },
+  "mobile-full": {
+   "header": {
+    "x": 0,
+    "y": 0.004615384615384616,
+    "w": 1,
+    "h": 0.012307692307692308,
+    "label": "Header: Add to Chrome"
+   },
+   "h1": {
+    "x": 0.041025641025641026,
+    "y": 0.04153846153846154,
+    "w": 0.9179487179487179,
+    "h": 0.02399639423076923,
+    "label": "H1: A better Deluge editor, inside Zoho CRM."
+   },
+   "primary-cta": {
+    "x": 0.041025641025641026,
+    "y": 0.09784254807692308,
+    "w": 0.9179487179487179,
+    "h": 0.009615384615384616,
+    "label": "Primary CTA: Add to Chrome"
+   },
+   "secondary-cta": {
+    "x": 0.041025641025641026,
+    "y": 0.109765625,
+    "w": 0.9179487179487179,
+    "h": 0.009615384615384616,
+    "label": "Secondary CTA: See how it works"
+   },
+   "h2-1": {
+    "x": 0.041,
+    "y": 0.2424579326923077,
+    "w": 0.9179487179487179,
+    "h": 0.012457932692307692,
+    "label": "H2: The Deluge editor, with the rough edges sanded."
+   }
+  }
+ }
+}

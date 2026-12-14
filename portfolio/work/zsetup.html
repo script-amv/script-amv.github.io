@@ -3,78 +3,245 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>ZSetup — case study · Dmitrii Shostak</title>
-<meta name="description" content="Case study: the ZSetup company site, designed from prototype to live page.">
-<meta name="color-scheme" content="light dark">
+<meta name="description" content="ZSetup, the company site and brand layer above a family of Zoho CRM products: services as one sentence, a product family on the company page, and a deliberately separate company layer. Web &amp; product design by Dmitrii Shostak, prototype to live page.">
 <link rel="canonical" href="https://script-amv.github.io/portfolio/work/zsetup.html">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Dmitrii Shostak">
+<meta property="og:type" content="article">
 <meta property="og:title" content="ZSetup — case study · Dmitrii Shostak">
-<meta property="og:description" content="Case study: the ZSetup company site, designed from prototype to live page.">
+<meta property="og:description" content="The company site and brand layer above a family of Zoho CRM products. Design, prototype to live page.">
 <meta property="og:url" content="https://script-amv.github.io/portfolio/work/zsetup.html">
 <meta property="og:image" content="https://script-amv.github.io/portfolio/assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://script-amv.github.io/portfolio/assets/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/tokens.css">
 <link rel="stylesheet" href="../assets/css/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="../index.html" aria-label="Dmitrii Shostak, home"><i aria-hidden="true"></i><span class="full">Dmitrii Shostak</span><span class="ds" aria-hidden="true">DS</span></a>
-<nav class="nav" aria-label="Primary">
-<a href="../index.html#work">Work</a><a href="../index.html#approach">Approach</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a>
-</nav>
-<span class="mono jst">Tokyo · JST</span>
-</div></header>
-<main id="main" class="case">
-<div class="wrap">
-<div class="case-head">
-<a class="crumb" href="../index.html#work">← Selected work</a>
-<h1>ZSetup</h1>
-<p class="hook">Home of the product family: Zoho CRM integrations, AI tools and developer extensions under one brand.</p>
-<dl class="metabar">
-<div><dt class="label">Role</dt><dd>Design, prototype to live page</dd></div>
-<div><dt class="label">Company</dt><dd>ZSetup</dd></div>
-<div><dt class="label">Type</dt><dd>Company site</dd></div>
-<div><dt class="label">Live site</dt><dd><a class="visit" href="https://zsetup.com" target="_blank" rel="noopener">zsetup.com ↗</a></dd></div>
-<div><dt class="label">Workflow</dt><dd>Figma · Claude Code · Claude Design</dd></div>
-</dl>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="hdr__brand" href="../index.html"><span class="hdr__logo" aria-hidden="true">DS</span>Dmitrii Shostak</a>
+    <nav class="hdr__nav" id="nav" aria-label="Primary">
+      <ul>
+        <li><a href="../index.html#work" aria-current="true">Work</a></li>
+        <li><a href="../index.html#system">System</a></li>
+        <li><a href="../index.html#how">How I work</a></li>
+        <li><a href="../index.html#earlier">Earlier</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li class="hdr__nav-extra"><a href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a></li>
+      </ul>
+    </nav>
+    <div class="hdr__actions">
+      <a class="btn btn--ghost btn--sm" href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a>
+      <a class="btn btn--ink btn--sm" href="mailto:dmitshostak@gmail.com">Email me</a>
+      <button class="hdr__menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+        <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap" id="top" style="padding-top:32px">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html#work">← All work</a><span>Sheet 05 / 05</span></nav>
+
+  <div style="margin-top:32px;max-width:var(--measure, 66ch)">
+    <h1 class="display">ZSetup</h1>
+    <p class="lead" style="margin-top:20px">Home of the product family: Zoho CRM integrations, AI tools and developer extensions under one brand.</p>
+    <p class="case-meta"><span class="case-meta__type">Company site · the brand layer</span><a class="case-meta__live" href="https://zsetup.com/" rel="noopener" target="_blank"><span class="live-dot" aria-hidden="true"></span>zsetup.com ↗</a><span class="case-meta__cap">captured 14 Dec 2026</span></p>
+  </div>
+
+  <figure class="plate" style="margin-top:56px">
+    <div class="plate__media">
+      <img src="../assets/shots/zsetup/desktop-hero-1600.webp" srcset="../assets/shots/zsetup/desktop-hero-800.webp 800w, ../assets/shots/zsetup/desktop-hero-1600.webp 1600w" sizes="(min-width:1336px) 1240px, calc(100vw - 2 * var(--margin))" width="1600" height="1000" alt="zsetup.com desktop first screen: the headline “Zoho, set up around your business.”, an Explore and a filled Email us button, and a Zoho CRM dashboard mockup below." fetchpriority="high">
+    </div>
+    <figcaption class="plate__cap"><span>zsetup.com · first screen · 1440×900 · captured 14 Dec 2026</span><span>dashboard figures in the mockup are demo data</span></figcaption>
+  </figure>
 </div>
-<figure class="cap case-hero"><div class="shot crop-top"><img src="../assets/shots/zsetup-desktop-hero.webp" srcset="../assets/shots/zsetup-desktop-hero-800.webp 800w, ../assets/shots/zsetup-desktop-hero.webp 1600w" sizes="(min-width:1220px) 1180px, 100vw" width="1600" height="1000" alt="Desktop first screen of zsetup.com: centred headline &quot;Zoho, set up around your business.&quot;, a short description and two buttons, Explore and Email us, on a soft pastel gradient." decoding="async" fetchpriority="high"></div><figcaption>The first screen of zsetup.com as shipped, cropped to the headline area.</figcaption></figure>
 
-<section><div class="cols"><h2 class="label" style="font-weight:400">Context &amp; goal</h2><div class="body"><p>ZSetup is a software company building AI products, integrations and developer tools for Zoho CRM. The company site is the home of that family, and the one place where services and products meet.</p><p>The goal for the page is orientation: say what the company does in one line, then route a visitor to the right place, whether that is a service, a product or an email.</p><p>The company site is a related but separate brand layer. It uses Inter, a 10px button radius and a softer off-white background, where the four product sites share Manrope and 12px radii.</p></div></div></section>
-
-<section><p class="label" style="margin-bottom:32px">Key decisions</p>
-<div class="decision"><div class="txt"><p class="label"><b>Decision 01</b></p><h3>A service headline that does the explaining</h3><p>"We implement Zoho" is an animated headline: the verb cycles through implement, integrate, optimise and support, and the rest of the sentence changes with it. One heading covers four services without four boxes.</p><p>Beside it, a diagram shows the job concretely: records from other tools mapped into Zoho CRM.</p></div>
-<figure class="cap"><div class="shot"><img src="../assets/shots/zsetup-crop-services.webp" width="1600" height="1000" alt="Services section of zsetup.com: a heading reading &quot;We implement Zoho&quot; with two links, next to a diagram of a data import from HubSpot, QuickBooks, Keap or a spreadsheet through a field-mapping card into Zoho CRM." loading="lazy" decoding="async"></div><figcaption><b>Services section.</b> The headline verb animates; the diagram shows a migration as a flow.</figcaption></figure></div>
-<div class="decision flip"><div class="txt"><p class="label"><b>Decision 02</b></p><h3>"We also build tools for Zoho" as the product block</h3><p>After the services, a block introduces the product family, LeadFilter AI, Zoho CRM AI Assistant and Zoho CRM DevTools, each with a one-line description and a real interface preview.</p><p>It is the bridge to the product sites in this portfolio: the company site names the family and links outward.</p></div>
-<figure class="cap"><div class="shot"><img src="../assets/shots/zsetup-crop-products.webp" width="1100" height="688" alt="The &quot;We also build tools for Zoho&quot; section of zsetup.com, with the LeadFilter AI preview table showing messages with spam scores and verdict tags, and the next product, Zoho CRM AI Assistant, beginning below it." loading="lazy" decoding="async"></div><figcaption><b>The product family.</b> Each product gets a name, a line of description and a real preview.</figcaption></figure></div>
-<div class="decision"><div class="txt"><p class="label"><b>Decision 03</b></p><h3>One contact path, large</h3><p>The page ends on a single address set at display size, "hello@zsetup.com", with a clear route for existing clients to support. "Email us" is also the filled button in the header and hero, so the same action repeats from the first screen to the last.</p></div>
-<figure class="cap"><div class="shot"><img src="../assets/shots/zsetup-detail-02-contact.webp" width="1400" height="814" alt="The contact section of zsetup.com: the email address hello@zsetup.com set in very large type over a soft gradient, with a smaller line for existing clients." loading="lazy" decoding="async"></div><figcaption><b>Contact.</b> The address itself is the interface.</figcaption></figure></div>
+<section class="wrap" style="padding-top:64px" aria-labelledby="goal-h">
+  <div class="goal">
+    <h2 class="label" id="goal-h">Goal</h2>
+    <p class="goal__text">Be the home of the product family: one company page that gathers Zoho CRM integrations, AI tools and developer extensions under one brand, with one filled action, Email us.</p>
+    <ol class="goal__nav">
+      <li><a href="#d1"><span class="balloon" aria-hidden="true">1</span>Services as a single sentence</a></li>
+      <li><a href="#d2"><span class="balloon" aria-hidden="true">2</span>A product family on the company page</a></li>
+      <li><a href="#d3"><span class="balloon" aria-hidden="true">3</span>The company layer of the system</a></li>
+    </ol>
+  </div>
 </section>
 
-<section><div class="cols"><h2 class="label" style="font-weight:400">Desktop and mobile</h2><div class="body">
-<div class="pair">
-<figure class="cap"><div class="shot crop-top"><img src="../assets/shots/zsetup-desktop-hero.webp" srcset="../assets/shots/zsetup-desktop-hero-800.webp 800w, ../assets/shots/zsetup-desktop-hero.webp 1600w" sizes="(min-width:900px) 520px, 100vw" width="1600" height="1000" alt="Desktop first screen of zsetup.com: centred headline &quot;Zoho, set up around your business.&quot;, a short description and two buttons, Explore and Email us, on a soft pastel gradient." decoding="async" loading="lazy"></div><figcaption>Desktop, 1600px wide.</figcaption></figure>
-<figure class="cap m"><div class="shot"><img src="../assets/shots/zsetup-mobile-hero.webp" srcset="../assets/shots/zsetup-mobile-hero-390.webp 390w, ../assets/shots/zsetup-mobile-hero.webp 780w" sizes="(min-width:700px) 340px, 60vw" width="780" height="1688" alt="Mobile first screen of zsetup.com with a logo and Support and Email us buttons in the header, the headline, a description, two buttons and the top of a product screenshot." decoding="async" loading="lazy"></div><figcaption>Mobile, single column.</figcaption></figure>
-</div>
-<p style="margin-top:20px">The same first-screen content reflows to one column, and the primary action stays reachable without scrolling.</p>
+<section class="wrap" style="margin-top:72px" aria-labelledby="dec-h">
+  <h2 class="label sheet-h sheet-h--rule" id="dec-h">Three decisions</h2>
 
-</div></div></section>
+  <article class="decision" id="d1" aria-labelledby="d1-h">
+    <div class="decision__media">
+      <figure class="zoom" style="--cx:0;--cy:.45;--cw:.314;--ch:.105;--ar:.4586">
+        <div class="zoom__view"><div class="zoom__canvas">
+          <img src="../assets/shots/zsetup/section-services-1400.webp" srcset="../assets/shots/zsetup/section-services-700.webp 700w, ../assets/shots/zsetup/section-services-1400.webp 1400w, ../assets/shots/zsetup/section-services-2520.webp 2520w" sizes="(min-width:960px) 1440px, 1115px" width="2520" height="5495" alt="Detail of the zsetup.com services section: the headline “We integrate Zoho with your tools” with two links beneath, “Zoho CRM implementation services →” and “All Zoho services →”." loading="lazy">
+          <div class="marks" aria-hidden="true"><span class="mark mark--bl" style="--x:.0444;--y:.4755;--w:.2633;--h:.035"><span class="mark__n">1</span></span></div>
+        </div></div>
+        <figcaption class="plate__cap"><span>zsetup.com · services, detail · 1:1</span><span>captured 14 Dec 2026 · “integrate” state</span></figcaption>
+      </figure>
+    </div>
+    <div class="decision__body">
+      <p class="decision__k"><span class="balloon" aria-hidden="true">1</span><span class="label">Decision 01 of 03</span></p>
+      <h3 class="h3" id="d1-h">Services as a single sentence</h3>
+      <dl class="decision__dl">
+        <div><dt>Decision</dt><dd>One headline swaps its verb — “We implement / integrate / optimise / support Zoho …” — so four services read as one sentence. Two plain links sit under it: “Zoho CRM implementation services →” and “All Zoho services →”.</dd></div>
+        <div><dt>Why</dt><dd>I put the services first because a home for a product family should say what it does before it lists what it builds. One repeated frame is meant to let the four services share one sentence instead of four cards.</dd></div>
+        <div><dt>Trade-off</dt><dd>The services are never side by side. In the capture only one verb is in view, so a visitor comparing them has to wait for the swap or scroll.</dd></div>
+      </dl>
+    </div>
+  </article>
 
-<section><div class="cols"><h2 class="label" style="font-weight:400">Outcome</h2><div class="body"><ul class="outcome"><li>The site is live at zsetup.com.</li><li>It links out to the product family it presents, whose four product sites share one design system.</li><li>One person took it from prototype to live page, with no handoff.</li></ul>
-<p style="margin-top:20px"><a class="btn" href="https://zsetup.com" target="_blank" rel="noopener">Visit zsetup.com ↗</a></p></div></div></section>
+  <article class="decision" id="d2" aria-labelledby="d2-h">
+    <div class="decision__media">
+      <figure class="zoom" style="--cx:0;--cy:.322;--cw:.42;--ch:.338;--ar:1.0465">
+        <div class="zoom__view"><div class="zoom__canvas">
+          <img src="../assets/shots/zsetup/section-products-1400.webp" srcset="../assets/shots/zsetup/section-products-700.webp 700w, ../assets/shots/zsetup/section-products-1400.webp 1400w, ../assets/shots/zsetup/section-products-2520.webp 2520w" sizes="(min-width:960px) 1440px, 835px" width="2520" height="2408" alt="Detail of the zsetup.com products section: “We also build tools for Zoho” above a list of three tabs, LeadFilter AI, Zoho CRM AI Assistant and Zoho CRM DevTools, each with a one-line description." loading="lazy">
+          <div class="marks" aria-hidden="true"><span class="mark" style="--x:.083;--y:.4379;--w:.3222;--h:.21"><span class="mark__n">2</span></span></div>
+        </div></div>
+        <figcaption class="plate__cap"><span>zsetup.com · products, detail · 1:1</span><span>demo panel sits to the right of this crop</span></figcaption>
+      </figure>
+    </div>
+    <div class="decision__body">
+      <p class="decision__k"><span class="balloon" aria-hidden="true">2</span><span class="label">Decision 02 of 03</span></p>
+      <h3 class="h3" id="d2-h">A product family on the company page</h3>
+      <dl class="decision__dl">
+        <div><dt>Decision</dt><dd>Under “We also build tools for Zoho”, LeadFilter AI, Zoho CRM AI Assistant and Zoho CRM DevTools are three tabs with one line each. A demo beside them shows the selected tool at work, and a quiet link below opens the full product range.</dd></div>
+        <div><dt>Why</dt><dd>This is where the family becomes visible as one set: the company page shows the tools ZSetup builds for Zoho, and the demo is there to show each tool working instead of describing it.</dd></div>
+        <div><dt>Trade-off</dt><dd>Only one tool is shown working at a time. A visitor comparing the three has to switch between tabs, and the company page can give each only one line.</dd></div>
+      </dl>
+    </div>
+  </article>
 
-<nav class="pn" aria-label="Case studies"><a href="crmworkbench.html" rel="prev"><span class="label">← Previous</span><span class="t">CRM Workbench</span></a><a href="../index.html#work" ><span class="label">Back to all work →</span><span class="t">Selected work</span></a></nav>
-</div>
+  <article class="decision" id="d3" aria-labelledby="d3-h">
+    <div class="decision__media">
+      <figure class="zoom" style="--cx:0;--cy:.13;--cw:1;--ch:.34;--ar:.4621;--iw:390">
+        <div class="zoom__view"><div class="zoom__canvas">
+          <img src="../assets/shots/zsetup/mobile-hero-390.webp" srcset="../assets/shots/zsetup/mobile-hero-390.webp 390w, ../assets/shots/zsetup/mobile-hero-780.webp 780w" sizes="390px" width="390" height="844" alt="Detail of the zsetup.com first screen on a phone: the Inter headline “Zoho, set up around your business.”, a one-line sub, and the Explore and filled Email us buttons." loading="lazy">
+          <div class="marks" aria-hidden="true">
+            <span class="mark mark--override" style="--x:.042;--y:.1528;--w:.9159;--h:.0967"><span class="mark__n">3a</span></span>
+            <span class="mark mark--override" style="--x:.5317;--y:.394;--w:.2092;--h:.0427"><span class="mark__n">3b</span></span>
+          </div>
+        </div></div>
+        <figcaption class="plate__cap"><span>zsetup.com · phone first screen, detail · 1:1</span><span>dashed = override · captured 14 Dec 2026</span></figcaption>
+      </figure>
+    </div>
+    <div class="decision__body">
+      <p class="decision__k"><span class="balloon" aria-hidden="true">3</span><span class="label">Decision 03 of 03</span></p>
+      <h3 class="h3" id="d3-h">The company layer of the system</h3>
+      <dl class="decision__dl">
+        <div><dt>Decision</dt><dd>zsetup.com runs a related but separate layer: an Inter 600 headline <span class="balloon" aria-hidden="true">3a</span>, a filled Email us button with 10px corners <span class="balloon" aria-hidden="true">3b</span>, and ink <code>#18191B</code> on <code>#FBFBFC</code>. The four product sites share Manrope 700, 12px and <code>#15171C</code> on white.</dd></div>
+        <div><dt>Why</dt><dd>The company sits above the products, so it should not look like any one of them. A quieter, cooler voice is meant to keep it from competing with a product, while the shared hero pattern and filled dark action are meant to show it is the same family.</dd></div>
+        <div><dt>Trade-off</dt><dd>Two near-identical systems mean more upkeep and can drift. A 2px radius and a slightly different ink can read as a mistake unless they are deliberate and written down.</dd></div>
+      </dl>
+    </div>
+  </article>
+</section>
+
+<section class="band" style="margin-top:96px;padding-block:64px" aria-labelledby="pair-h">
+  <div class="wrap">
+    <div class="pair pair--phone">
+      <figure class="plate plate--phone">
+        <div class="plate__media"><img src="../assets/shots/zsetup/mobile-hero-390.webp" srcset="../assets/shots/zsetup/mobile-hero-390.webp 390w, ../assets/shots/zsetup/mobile-hero-780.webp 780w" sizes="300px" width="390" height="844" alt="zsetup.com first screen on a phone: the headline “Zoho, set up around your business.”, an Explore and an Email us button, and the Zoho CRM mockup below." loading="lazy"></div>
+        <figcaption class="plate__cap"><span>mobile · 390×844</span></figcaption>
+      </figure>
+      <div class="pair__text">
+        <h2 class="label" id="pair-h">On a phone</h2>
+        <p class="note">The order holds: headline, one sentence, Explore and Email us side by side, then the Zoho CRM mockup. The header keeps Support and Email us beside the logo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="margin-top:96px" aria-labelledby="sys-h">
+  <h2 class="label sheet-h" id="sys-h">In the system</h2>
+  <div class="inherits">
+    <div class="inherits__group">
+      <h3 class="label">Inherits</h3>
+      <ul class="chips" role="list">
+        <li class="chip">Hero: headline · one-line sub · two actions</li>
+        <li class="chip">One filled dark primary action</li>
+        <li class="chip">Header: logo left, one filled action right (plus Support, see overrides)</li>
+        <li class="chip">Goal-first first screen</li>
+      </ul>
+    </div>
+    <div class="inherits__group">
+      <h3 class="label">Overrides / adds</h3>
+      <ul class="chips" role="list">
+        <li class="chip chip--override">Inter 600 headlines</li>
+        <li class="chip chip--override">10px radius buttons</li>
+        <li class="chip chip--override">Ink <code>#18191B</code> on <code>#FBFBFC</code></li>
+        <li class="chip chip--override">Header adds a Support button</li>
+        <li class="chip chip--override">Uppercase mono section eyebrows</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="label sheet-h" id="res-h" style="margin-top:56px">Result</h2>
+  <div class="result-wrap">
+    <ul class="result" role="list">
+      <li class="result__live"><span><span class="live">Live</span> at <a href="https://zsetup.com/">zsetup.com ↗</a></span></li>
+      <li>The company layer of the family system: Inter, 10px radius, #18191B on #FBFBFC, beside the product sites' Manrope and 12px</li>
+      <li>One page that runs from services to the product list to a contact section, with Email us in the header and the hero</li>
+      <li>One owner from prototype to live page — no handoff</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap" style="margin-top:96px;margin-bottom:96px" aria-label="More sheets">
+  <nav class="next" aria-label="More sheets">
+    <a class="next__prev" href="crmworkbench.html"><span class="next__k">← Sheet 04 / 05</span><span class="next__t">CRM Workbench</span></a>
+    <a class="next__next" href="askincrm.html"><span class="next__k">Sheet 01 / 05 →</span><span class="next__t">Zoho CRM AI</span></a>
+  </nav>
+</section>
 </main>
-<footer class="site-footer"><div class="wrap">
-<p>Dmitrii Shostak · Tokyo · © 2026</p>
-<p>Set in Manrope, the typeface of the product family it shows.</p>
-</div></footer>
+
+<section class="close" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="close__grid">
+      <div>
+        <p class="eyebrow">contact</p>
+        <h2 class="h2" id="close-h" style="margin-top:16px">Hiring for web, product, marketing design or design engineering?</h2>
+      </div>
+      <div>
+        <div class="close__email">
+          <a href="mailto:dmitshostak@gmail.com">dmitshostak@gmail.com</a>
+          <button class="btn btn--on-ink btn--sm" type="button" data-copy="dmitshostak@gmail.com" hidden><span data-copy-label>Copy email</span></button>
+        </div>
+        <p class="close__links"><a href="https://www.linkedin.com/in/script-amv">LinkedIn ↗</a><a href="https://github.com/script-amv">GitHub ↗</a><a href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__grid">
+      <div>
+        <p class="ftr__name">Dmitrii Shostak</p>
+        <p class="ftr__role">Web &amp; product designer · Tokyo</p>
+        <p class="note" style="margin-top:16px;max-width:40ch">Set in Manrope — the typeface of the product family it shows.</p>
+      </div>
+      <nav aria-label="Sections">
+        <p class="label" style="margin-bottom:8px">Sections</p>
+        <ul class="ftr__list"><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#system">System</a></li><li><a href="../index.html#how">How I work</a></li><li><a href="../index.html#about">About</a></li></ul>
+      </nav>
+      <div>
+        <p class="label" style="margin-bottom:8px">Contact</p>
+        <ul class="ftr__list"><li><a href="mailto:dmitshostak@gmail.com">dmitshostak@gmail.com</a></li><li><a href="https://www.linkedin.com/in/script-amv">LinkedIn ↗</a></li><li><a href="https://github.com/script-amv">GitHub ↗</a></li><li><a href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a></li></ul>
+      </div>
+    </div>
+    <p class="ftr__bottom"><span>© 2026 Dmitrii Shostak</span><span>Tokyo · English · <span lang="ja">日本語</span> (JLPT N1)</span></p>
+  </div>
+</footer>
+
+<script src="../assets/js/site.js" defer></script>
 </body>
 </html>

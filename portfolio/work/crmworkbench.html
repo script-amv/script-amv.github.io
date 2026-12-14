@@ -3,78 +3,256 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>CRM Workbench — case study · Dmitrii Shostak</title>
-<meta name="description" content="Case study: the CRM Workbench portal, designed from prototype to live page.">
-<meta name="color-scheme" content="light dark">
+<meta name="description" content="CRM Workbench (crmworkbench.com): one account, billing and runtime behind every ZSetup integration. Three design decisions on measured captures of the live page, by Dmitrii Shostak.">
 <link rel="canonical" href="https://script-amv.github.io/portfolio/work/crmworkbench.html">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Dmitrii Shostak">
+<meta property="og:type" content="article">
 <meta property="og:title" content="CRM Workbench — case study · Dmitrii Shostak">
-<meta property="og:description" content="Case study: the CRM Workbench portal, designed from prototype to live page.">
+<meta property="og:description" content="One account, billing and runtime behind every ZSetup integration. Three decisions on the live page.">
 <meta property="og:url" content="https://script-amv.github.io/portfolio/work/crmworkbench.html">
 <meta property="og:image" content="https://script-amv.github.io/portfolio/assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://script-amv.github.io/portfolio/assets/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/tokens.css">
 <link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="../index.html" aria-label="Dmitrii Shostak, home"><i aria-hidden="true"></i><span class="full">Dmitrii Shostak</span><span class="ds" aria-hidden="true">DS</span></a>
-<nav class="nav" aria-label="Primary">
-<a href="../index.html#work">Work</a><a href="../index.html#approach">Approach</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a>
-</nav>
-<span class="mono jst">Tokyo · JST</span>
-</div></header>
-<main id="main" class="case">
-<div class="wrap">
-<div class="case-head">
-<a class="crumb" href="../index.html#work">← Selected work</a>
-<h1>CRM Workbench</h1>
-<p class="hook">One account, billing and runtime behind every ZSetup integration.</p>
-<dl class="metabar">
-<div><dt class="label">Role</dt><dd>Design, prototype to live page</dd></div>
-<div><dt class="label">Company</dt><dd>ZSetup</dd></div>
-<div><dt class="label">Type</dt><dd>Portal</dd></div>
-<div><dt class="label">Live site</dt><dd><a class="visit" href="https://crmworkbench.com" target="_blank" rel="noopener">crmworkbench.com ↗</a></dd></div>
-<div><dt class="label">Workflow</dt><dd>Figma · Claude Code · Claude Design</dd></div>
-</dl>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="hdr__brand" href="../index.html"><span class="hdr__logo" aria-hidden="true">DS</span>Dmitrii Shostak</a>
+    <nav class="hdr__nav" id="nav" aria-label="Primary">
+      <ul>
+        <li><a href="../index.html#work" aria-current="true">Work</a></li>
+        <li><a href="../index.html#system">System</a></li>
+        <li><a href="../index.html#how">How I work</a></li>
+        <li><a href="../index.html#earlier">Earlier</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li class="hdr__nav-extra"><a href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a></li>
+      </ul>
+    </nav>
+    <div class="hdr__actions">
+      <a class="btn btn--ghost btn--sm" href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a>
+      <a class="btn btn--ink btn--sm" href="mailto:dmitshostak@gmail.com">Email me</a>
+      <button class="hdr__menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+        <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap" style="padding-top:32px">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html#work">← All work</a><span>Sheet 04 / 05</span></nav>
+  <div class="case-head" style="margin-top:32px">
+    <h1 class="display">CRM Workbench</h1>
+    <p class="lead" style="margin-top:20px">One account, billing and runtime behind every ZSetup integration.</p>
+    <p class="case-meta"><span class="case-meta__type">Portal</span><a class="case-meta__live" href="https://crmworkbench.com/" rel="noopener" target="_blank"><span class="live-dot" aria-hidden="true"></span>crmworkbench.com ↗</a><span class="case-meta__cap">captured 14 Dec 2026</span></p>
+  </div>
+
+  <figure class="plate" style="margin-top:56px">
+    <div class="plate__media">
+      <img src="../assets/shots/crmworkbench/desktop-hero-1600.webp" srcset="../assets/shots/crmworkbench/desktop-hero-800.webp 800w, ../assets/shots/crmworkbench/desktop-hero-1600.webp 1600w, ../assets/shots/crmworkbench/desktop-hero-2880.webp 2880w" sizes="(min-width:1336px) 1240px, calc(100vw - 2 * var(--margin))" width="1600" height="1000" alt="crmworkbench.com desktop first screen: the headline “Connect your tools to Zoho CRM in minutes.” with tool icons set inline, a Browse extensions button and a Go to dashboard button." fetchpriority="high">
+    </div>
+    <figcaption class="plate__cap"><span>crmworkbench.com · first screen · 1440×900</span><span>captured 14 Dec 2026</span></figcaption>
+  </figure>
 </div>
-<figure class="cap case-hero"><div class="shot"><img src="../assets/shots/crmworkbench-desktop-hero.webp" srcset="../assets/shots/crmworkbench-desktop-hero-800.webp 800w, ../assets/shots/crmworkbench-desktop-hero.webp 1600w" sizes="(min-width:1220px) 1180px, 100vw" width="1600" height="1000" alt="Desktop first screen of crmworkbench.com: centred headline &quot;Connect your tools to Zoho CRM in minutes.&quot; with small tool icons inline, a dark Browse extensions button and the top of the extensions catalog." decoding="async" fetchpriority="high"></div><figcaption>The first screen of crmworkbench.com as shipped; the catalog heading begins below the buttons.</figcaption></figure>
 
-<section><div class="cols"><h2 class="label" style="font-weight:400">Context &amp; goal</h2><div class="body"><p>CRM Workbench is the portal behind ZSetup's integrations. It has to work as a catalog for people choosing an integration, and as the front door to the account where each one is managed.</p><p>The goal-first question was how fast a visitor can go from a tool they use to an installed extension. The page answers with a catalog on the home page, one repeated path for every integration, and plans stated per integration.</p></div></div></section>
-
-<section><p class="label" style="margin-bottom:32px">Key decisions</p>
-<div class="decision"><div class="txt"><p class="label"><b>Decision 01</b></p><h3>A catalog with statuses and filters</h3><p>"Extensions for Zoho CRM" lists each integration as a card: name, category, one-line description, platform and a status tag such as "In development" or "Coming soon". Category filters (Conversation intelligence, Enrichment, Accounting, Support and more) and search sit above.</p><p>Cards that are not yet open carry honest actions, "Get early access" or "Join the waitlist", so the catalog can grow without implying anything is live that is not.</p></div>
-<figure class="cap"><div class="shot"><img src="../assets/shots/crmworkbench-detail-01-integrations.webp" width="1400" height="1044" alt="The Extensions for Zoho CRM catalog on crmworkbench.com: category filter pills above a grid of six integration cards for Gong, Calendly, Clay, QuickBooks Online, QuickBooks and Twilio SMS, each with a status tag." loading="lazy" decoding="async"></div><figcaption><b>The catalog.</b> Status, category and next action are visible on every card without opening it.</figcaption></figure></div>
-<div class="decision flip"><div class="txt"><p class="label"><b>Decision 02</b></p><h3>Three steps from catalog to sync</h3><p>"The same path for every integration": find an extension, install it from Zoho Marketplace, manage it in your dashboard. The page repeats one pattern for all of them, so a visitor learns the process once.</p><p>The numbered steps also describe the portal's job: discovery in the marketplace, management in one dashboard.</p></div>
-<figure class="cap"><div class="shot"><img src="../assets/shots/crmworkbench-detail-02-how-it-works.webp" width="1400" height="553" alt="Section &quot;Three steps from catalog to sync.&quot; with three numbered columns: Find an extension, Install from Zoho Marketplace, Manage it in your dashboard." loading="lazy" decoding="async"></div><figcaption><b>One path.</b> Three numbered steps with plain verbs and no diagram.</figcaption></figure></div>
-<div class="decision"><div class="txt"><p class="label"><b>Decision 03</b></p><h3>Three plans per integration</h3><p>Pricing is shown per integration with Starter, Growth and Business plans and a short checklist: free to install from Zoho Marketplace, prices indicative until an integration opens, fees from the other tool are separate.</p><p>Stating the caveats beside the numbers keeps the page honest while the catalog is still filling.</p></div>
-<figure class="cap"><div class="shot"><img src="../assets/shots/crmworkbench-detail-03-pricing.webp" width="1400" height="663" alt="Section &quot;Three plans per integration.&quot; with a checklist on the left and a card on the right listing Starter, Growth and Business plans with indicative monthly prices." loading="lazy" decoding="async"></div><figcaption><b>Pricing with caveats.</b> The label "indicative prices" travels with the numbers.</figcaption></figure></div>
+<section class="wrap" style="margin-top:72px" aria-labelledby="goal-h">
+  <div class="goal">
+    <h2 class="label" id="goal-h">Goal</h2>
+    <p class="goal__text">One account, billing and runtime behind every ZSetup integration: show it as one place, where each integration is a row in one catalog.</p>
+    <ol class="goal__nav">
+      <li><a href="#d1"><span class="balloon" aria-hidden="true">1</span>The headline carries the integrations</a></li>
+      <li><a href="#d2"><span class="balloon" aria-hidden="true">2</span>A catalog that admits what is not ready</a></li>
+      <li><a href="#d3"><span class="balloon" aria-hidden="true">3</span>Three steps, same path for every integration</a></li>
+    </ol>
+  </div>
 </section>
 
-<section><div class="cols"><h2 class="label" style="font-weight:400">Desktop and mobile</h2><div class="body">
-<div class="pair">
-<figure class="cap"><div class="shot"><img src="../assets/shots/crmworkbench-desktop-hero.webp" srcset="../assets/shots/crmworkbench-desktop-hero-800.webp 800w, ../assets/shots/crmworkbench-desktop-hero.webp 1600w" sizes="(min-width:900px) 520px, 100vw" width="1600" height="1000" alt="Desktop first screen of crmworkbench.com: centred headline &quot;Connect your tools to Zoho CRM in minutes.&quot; with small tool icons inline, a dark Browse extensions button and the top of the extensions catalog." decoding="async" loading="lazy"></div><figcaption>Desktop, 1600px wide.</figcaption></figure>
-<figure class="cap m"><div class="shot"><img src="../assets/shots/crmworkbench-mobile-hero.webp" srcset="../assets/shots/crmworkbench-mobile-hero-390.webp 390w, ../assets/shots/crmworkbench-mobile-hero.webp 780w" sizes="(min-width:700px) 340px, 60vw" width="780" height="1688" alt="Mobile first screen of crmworkbench.com with the headline, description, a dark Browse extensions button and a Go to dashboard button." decoding="async" loading="lazy"></div><figcaption>Mobile, single column.</figcaption></figure>
-</div>
-<p style="margin-top:20px">The same first-screen content reflows to one column, and the primary action stays reachable without scrolling.</p>
-<div class="also"><p class="label"><b>●</b> Also built · build work</p><p>I also built the portal behind every integration: one account, billing and runtime. Free marketplace listings drive discovery, and paid usage runs on ZSetup's own site. That is build and engineering work, separate from the page design above.</p></div>
-</div></div></section>
+<section class="wrap" style="margin-top:72px" aria-labelledby="dec-h">
+  <h2 class="label sheet-h sheet-h--rule" id="dec-h">Three decisions</h2>
 
-<section><div class="cols"><h2 class="label" style="font-weight:400">Outcome</h2><div class="body"><ul class="outcome"><li>The portal is live at crmworkbench.com.</li><li>It ships in the shared product-family system: Manrope, ink #15171C, 12px radii.</li><li>One person took it from prototype to live page, with no handoff.</li></ul>
-<p style="margin-top:20px"><a class="btn" href="https://crmworkbench.com" target="_blank" rel="noopener">Visit crmworkbench.com ↗</a></p></div></div></section>
+  <article class="decision" id="d1" aria-labelledby="d1-h">
+    <div class="decision__media">
+      <figure class="zoom" style="--cx:0.2;--cy:0.14;--cw:0.6;--ch:0.46;--ar:1.6000">
+        <div class="zoom__view">
+          <div class="zoom__canvas">
+            <img src="../assets/shots/crmworkbench/desktop-hero-1600.webp" srcset="../assets/shots/crmworkbench/desktop-hero-800.webp 800w, ../assets/shots/crmworkbench/desktop-hero-1600.webp 1600w, ../assets/shots/crmworkbench/desktop-hero-2880.webp 2880w" sizes="(min-width:960px) 1167px, calc((100vw - 40px) / 0.6)" width="1600" height="1000" alt="Detail of crmworkbench.com’s first screen: the headline “Connect your tools to Zoho CRM in minutes.” with three tool icons set inline, and the line “No workflows to build, no code, no maintenance.” below it." loading="lazy">
+            <div class="marks" aria-hidden="true">
+              <span class="mark" style="--x:0.2779;--y:0.1733;--w:0.4442;--h:0.1312"><span class="mark__n">1a</span></span><span class="mark" style="--x:0.2639;--y:0.3223;--w:0.4722;--h:0.0889"><span class="mark__n">1b</span></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="plate__cap"><span>crmworkbench.com · first screen, detail · 1:1</span><span>captured 14 Dec 2026</span></figcaption>
+      </figure>
+    </div>
+    <div class="decision__body">
+      <p class="decision__k"><span class="balloon" aria-hidden="true">1</span><span class="label">Decision 01 of 03</span></p>
+      <h3 class="h3" id="d1-h">The headline carries the integrations</h3>
+      <dl class="decision__dl">
+        <div><dt>Decision</dt><dd>I set small tool icons inside the headline itself, between the words <span class="balloon" aria-hidden="true">1a</span>, and put the promise “No workflows to build, no code, no maintenance…” directly under it <span class="balloon" aria-hidden="true">1b</span>.</dd></div>
+        <div><dt>Why</dt><dd>The portal’s job is to be the one place every integration lives. Showing the tools in the sentence is meant to say “many tools, one front door” on the first screen, and the sub line is meant to answer three common doubts, workflows, code and maintenance, in one sentence.</dd></div>
+        <div><dt>Trade-off</dt><dd>Icons inside a headline break the line rhythm and wrap awkwardly on a phone. The cost is a smaller headline, 48px against 64–68px on the sibling sites, so the icons stay in proportion.</dd></div>
+      </dl>
+    </div>
+  </article>
 
-<nav class="pn" aria-label="Case studies"><a href="devtools.html" rel="prev"><span class="label">← Previous</span><span class="t">Zoho CRM DevTools</span></a><a href="zsetup.html" rel="next"><span class="label">Next →</span><span class="t">ZSetup</span></a></nav>
-</div>
+  <article class="decision" id="d2" aria-labelledby="d2-h">
+    <div class="decision__media">
+      <figure class="zoom" style="--cx:0.085;--cy:0.232;--cw:0.549;--ch:0.3915;--ar:1.3408">
+        <div class="zoom__view">
+          <div class="zoom__canvas">
+            <img src="../assets/shots/crmworkbench/section-integrations-1400.webp" srcset="../assets/shots/crmworkbench/section-integrations-700.webp 700w, ../assets/shots/crmworkbench/section-integrations-1400.webp 1400w, ../assets/shots/crmworkbench/section-integrations-2520.webp 2520w" sizes="(min-width:960px) 1275px, calc((100vw - 40px) / 0.549)" width="1440" height="1074" alt="Detail of crmworkbench.com’s integrations section: category filters above the first catalog cards; Gong is labelled In development and offers Get early access." loading="lazy">
+            <div class="marks" aria-hidden="true">
+              <span class="mark mark--cut" style="--x:0.1153;--y:0.2549;--w:0.7694;--h:0.0373"><span class="mark__n">2a</span></span><span class="mark mark--br" style="--x:0.2713;--y:0.3601;--w:0.0794;--h:0.0317"><span class="mark__n">2b</span></span><span class="mark mark--br" style="--x:0.1326;--y:0.5613;--w:0.2181;--h:0.0298"><span class="mark__n">2c</span></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="plate__cap"><span>crmworkbench.com · integrations section, detail · 1:1</span><span>captured 14 Dec 2026</span></figcaption>
+      </figure>
+    </div>
+    <div class="decision__body">
+      <p class="decision__k"><span class="balloon" aria-hidden="true">2</span><span class="label">Decision 02 of 03</span></p>
+      <h3 class="h3" id="d2-h">A catalog that admits what is not ready</h3>
+      <dl class="decision__dl">
+        <div><dt>Decision</dt><dd>Every card carries a status label <span class="balloon" aria-hidden="true">2b</span>, “In development” or “Coming soon”, and an action that matches it <span class="balloon" aria-hidden="true">2c</span>: “Get early access” or “Join the waitlist”. Category filters and search sit above the cards <span class="balloon" aria-hidden="true">2a</span>.</dd></div>
+        <div><dt>Why</dt><dd>A catalog that is the entry to one account has to be trustworthy about what it can do today. Naming each state, and giving each state its own honest action, is meant to keep the catalog the single place to look without overselling any one integration.</dd></div>
+        <div><dt>Trade-off</dt><dd>Showing unfinished integrations makes the catalog look thin next to a list of only finished ones. I chose a visible gap over a hidden one, and the filters and search have to earn their space on a short list.</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <article class="decision" id="d3" aria-labelledby="d3-h">
+    <div class="decision__media">
+      <figure class="zoom" style="--cx:0.08;--cy:0.17;--cw:0.84;--ch:0.7;--ar:2.5397">
+        <div class="zoom__view">
+          <div class="zoom__canvas">
+            <img src="../assets/shots/crmworkbench/section-how-it-works-1400.webp" srcset="../assets/shots/crmworkbench/section-how-it-works-700.webp 700w, ../assets/shots/crmworkbench/section-how-it-works-1400.webp 1400w, ../assets/shots/crmworkbench/section-how-it-works-2520.webp 2520w" sizes="(min-width:960px) 833px, calc((100vw - 40px) / 0.84)" width="1440" height="567" alt="Detail of crmworkbench.com’s how-it-works section: “Three steps from catalog to sync.”, “The same path for every integration.”, and the first steps, Find an extension and Install from Zoho Marketplace." loading="lazy">
+            <div class="marks" aria-hidden="true">
+              <span class="mark" style="--x:0.1153;--y:0.2468;--w:0.4722;--h:0.1892"><span class="mark__n">3a</span></span><span class="mark" style="--x:0.1153;--y:0.5981;--w:0.7694;--h:0.2115"><span class="mark__n">3b</span></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="plate__cap"><span>crmworkbench.com · how-it-works section, detail · 0.6×</span><span>captured 14 Dec 2026</span></figcaption>
+      </figure>
+    </div>
+    <div class="decision__body">
+      <p class="decision__k"><span class="balloon" aria-hidden="true">3</span><span class="label">Decision 03 of 03</span></p>
+      <h3 class="h3" id="d3-h">Three steps, same path for every integration</h3>
+      <dl class="decision__dl">
+        <div><dt>Decision</dt><dd>The headline names the whole journey, “Three steps from catalog to sync.” <span class="balloon" aria-hidden="true">3a</span>, and the line under it promises “The same path for every integration.” Three numbered steps follow <span class="balloon" aria-hidden="true">3b</span>: find, install from Zoho Marketplace, manage in the dashboard.</dd></div>
+        <div><dt>Why</dt><dd>One account, billing and runtime only reads as one thing if every integration behaves the same. Stating the path once, and ending it in the dashboard, is meant to show where the account lives before anyone signs in.</dd></div>
+        <div><dt>Trade-off</dt><dd>A single fixed path hides the differences between integrations, so anything that needs extra setup has to be explained after step three rather than inside it.</dd></div>
+      </dl>
+    </div>
+  </article>
+</section>
+
+<section class="band" style="margin-top:96px;padding-block:64px" aria-labelledby="pair-h">
+  <div class="wrap">
+    <div class="pair pair--phone">
+      <figure class="plate plate--phone">
+        <div class="plate__media"><img src="../assets/shots/crmworkbench/mobile-hero-390.webp" srcset="../assets/shots/crmworkbench/mobile-hero-390.webp 390w, ../assets/shots/crmworkbench/mobile-hero-780.webp 780w" sizes="300px" width="390" height="844" alt="crmworkbench.com first screen on a phone: the headline with tool icons wrapping across four lines and a Browse extensions button." loading="lazy"></div>
+        <figcaption class="plate__cap"><span>mobile · 390×844</span></figcaption>
+      </figure>
+      <div class="pair__text">
+        <h2 class="label" id="pair-h">On a phone</h2>
+        <p class="note">The icons wrap with the words, so the headline runs to four lines. The sentence still reads left to right, then the sub line, then Browse extensions at its own width.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="margin-top:96px" aria-labelledby="sys-h">
+  <h2 class="label sheet-h" id="sys-h">In the system</h2>
+  <div class="inherits">
+    <div class="inherits__group">
+      <h3 class="label">Inherits</h3>
+      <ul class="chips" role="list">
+        <li class="chip">Manrope 700 headlines</li>
+        <li class="chip">Ink <code>#15171C</code></li>
+        <li class="chip">12px radius buttons</li>
+        <li class="chip">Header: logo · nav · sign-in link · one filled action</li>
+        <li class="chip">Lowercase section eyebrows</li>
+        <li class="chip">Warm grey section band</li>
+      </ul>
+    </div>
+    <div class="inherits__group">
+      <h3 class="label">Overrides / adds</h3>
+      <ul class="chips" role="list">
+        <li class="chip chip--override">Centred hero, tool icons in the headline</li>
+        <li class="chip chip--override">Catalog cards with status labels</li>
+        <li class="chip chip--override">H1 at 48px, not 64–68</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="label sheet-h" id="res-h" style="margin-top:56px">Result</h2>
+  <div class="result-wrap">
+    <ul class="result" role="list">
+      <li class="result__live"><span><span class="live">Live</span> at <a href="https://crmworkbench.com/">crmworkbench.com ↗</a></span></li>
+      <li>Six integrations listed, each marked In development or Coming soon at capture, 14 Dec 2026</li>
+      <li>Prices on the page are labelled indicative until an integration opens</li>
+      <li>Ships in the shared family system, one owner from prototype to live page — no handoff</li>
+    </ul>
+    <aside class="also-built" aria-label="Also built">
+      <p class="label">Also built (engineering)</p>
+      <p>The portal behind every integration — one account, billing and runtime. Free marketplace listings are the way in, and paid usage is set up to run on ZSetup’s own site.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="wrap" style="margin-top:96px" aria-label="More sheets">
+  <nav class="next" aria-label="More sheets">
+    <a class="next__prev" href="devtools.html"><span class="next__k">← Sheet 03 / 05</span><span class="next__t">Zoho CRM DevTools</span></a>
+    <a class="next__next" href="zsetup.html"><span class="next__k">Sheet 05 / 05 →</span><span class="next__t">ZSetup</span></a>
+  </nav>
+</section>
 </main>
-<footer class="site-footer"><div class="wrap">
-<p>Dmitrii Shostak · Tokyo · © 2026</p>
-<p>Set in Manrope, the typeface of the product family it shows.</p>
-</div></footer>
+
+<section class="close" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="close__grid">
+      <div>
+        <p class="eyebrow">contact</p>
+        <h2 class="h2" id="close-h" style="margin-top:16px">Hiring for web, product, marketing design or design engineering?</h2>
+      </div>
+      <div>
+        <div class="close__email">
+          <a href="mailto:dmitshostak@gmail.com">dmitshostak@gmail.com</a>
+          <button class="btn btn--on-ink btn--sm" type="button" data-copy="dmitshostak@gmail.com" hidden><span data-copy-label>Copy email</span></button>
+        </div>
+        <p class="close__links"><a href="https://www.linkedin.com/in/script-amv">LinkedIn ↗</a><a href="https://github.com/script-amv">GitHub ↗</a><a href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__grid">
+      <div>
+        <p class="ftr__name">Dmitrii Shostak</p>
+        <p class="ftr__role">Web &amp; product designer · Tokyo</p>
+        <p class="note" style="margin-top:16px;max-width:40ch">Set in Manrope — the typeface of the product family it shows.</p>
+      </div>
+      <nav aria-label="Sections">
+        <p class="label" style="margin-bottom:8px">Sections</p>
+        <ul class="ftr__list"><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#system">System</a></li><li><a href="../index.html#how">How I work</a></li><li><a href="../index.html#about">About</a></li></ul>
+      </nav>
+      <div>
+        <p class="label" style="margin-bottom:8px">Contact</p>
+        <ul class="ftr__list"><li><a href="mailto:dmitshostak@gmail.com">dmitshostak@gmail.com</a></li><li><a href="https://www.linkedin.com/in/script-amv">LinkedIn ↗</a></li><li><a href="https://github.com/script-amv">GitHub ↗</a></li><li><a href="../assets/Dmitrii_Shostak_CV.pdf">CV (PDF)</a></li></ul>
+      </div>
+    </div>
+    <p class="ftr__bottom"><span>© 2026 Dmitrii Shostak</span><span>Tokyo · English · <span lang="ja">日本語</span> (JLPT N1)</span></p>
+  </div>
+</footer>
 </body>
 </html>

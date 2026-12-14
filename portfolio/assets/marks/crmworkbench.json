@@ -1,0 +1,523 @@
+{
+ "slug": "crmworkbench",
+ "url": "https://crmworkbench.com/",
+ "captured": "2026-12-14",
+ "images": {
+  "desktop-hero": {
+   "src": "shots/crmworkbench/desktop-hero-2880.webp",
+   "w": 1440,
+   "h": 900,
+   "srcset": [
+    "shots/crmworkbench/desktop-hero-800.webp 800w",
+    "shots/crmworkbench/desktop-hero-1600.webp 1600w",
+    "shots/crmworkbench/desktop-hero-2880.webp 2880w"
+   ]
+  },
+  "desktop-full": {
+   "src": "shots/crmworkbench/desktop-full-1600.webp",
+   "w": 1440,
+   "h": 4719,
+   "srcset": [
+    "shots/crmworkbench/desktop-full-800.webp 800w",
+    "shots/crmworkbench/desktop-full-1600.webp 1600w"
+   ]
+  },
+  "section-integrations": {
+   "src": "shots/crmworkbench/section-integrations-2520.webp",
+   "w": 1440,
+   "h": 1074,
+   "srcset": [
+    "shots/crmworkbench/section-integrations-700.webp 700w",
+    "shots/crmworkbench/section-integrations-1400.webp 1400w",
+    "shots/crmworkbench/section-integrations-2520.webp 2520w"
+   ],
+   "h2": "Extensions for Zoho CRM"
+  },
+  "section-how-it-works": {
+   "src": "shots/crmworkbench/section-how-it-works-2520.webp",
+   "w": 1440,
+   "h": 567,
+   "srcset": [
+    "shots/crmworkbench/section-how-it-works-700.webp 700w",
+    "shots/crmworkbench/section-how-it-works-1400.webp 1400w",
+    "shots/crmworkbench/section-how-it-works-2520.webp 2520w"
+   ],
+   "h2": "Three steps from catalog to sync."
+  },
+  "section-pricing": {
+   "src": "shots/crmworkbench/section-pricing-1400.webp",
+   "w": 1440,
+   "h": 681,
+   "srcset": [
+    "shots/crmworkbench/section-pricing-700.webp 700w",
+    "shots/crmworkbench/section-pricing-1400.webp 1400w"
+   ],
+   "h2": "Three plans per integration."
+  },
+  "section-faq": {
+   "src": "shots/crmworkbench/section-faq-1400.webp",
+   "w": 1440,
+   "h": 802,
+   "srcset": [
+    "shots/crmworkbench/section-faq-700.webp 700w",
+    "shots/crmworkbench/section-faq-1400.webp 1400w"
+   ],
+   "h2": "Before you start"
+  },
+  "section-start": {
+   "src": "shots/crmworkbench/section-start-1400.webp",
+   "w": 1440,
+   "h": 546,
+   "srcset": [
+    "shots/crmworkbench/section-start-700.webp 700w",
+    "shots/crmworkbench/section-start-1400.webp 1400w"
+   ],
+   "h2": "Start with one integration. Add the rest when you need them."
+  },
+  "mobile-hero": {
+   "src": "shots/crmworkbench/mobile-hero-780.webp",
+   "w": 390,
+   "h": 844,
+   "srcset": [
+    "shots/crmworkbench/mobile-hero-390.webp 390w",
+    "shots/crmworkbench/mobile-hero-780.webp 780w"
+   ],
+   "thumb": {
+    "src": "shots/crmworkbench/mobile-hero-thumb.webp",
+    "srcset": [
+     "shots/crmworkbench/mobile-hero-thumb.webp 96w",
+     "shots/crmworkbench/mobile-hero-thumb-2x.webp 192w"
+    ],
+    "w": 96
+   }
+  },
+  "mobile-full": {
+   "src": "shots/crmworkbench/mobile-full-780.webp",
+   "w": 390,
+   "h": 5200,
+   "srcset": [
+    "shots/crmworkbench/mobile-full-390.webp 390w",
+    "shots/crmworkbench/mobile-full-780.webp 780w"
+   ]
+  }
+ },
+ "marks": {
+  "desktop-hero": {
+   "header": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.08,
+    "label": "Header: CRM Workbench Integrations Pricing Docs Request Contact Sign"
+   },
+   "h1": {
+    "x": 0.2806640625,
+    "y": 0.17777777777777778,
+    "w": 0.43866102430555554,
+    "h": 0.12232638888888889,
+    "label": "H1: Connect your tools to Zoho CRM in minutes."
+   },
+   "primary-cta": {
+    "x": 0.3739691840277778,
+    "y": 0.44677083333333334,
+    "w": 0.12744140625,
+    "h": 0.05555555555555555,
+    "label": "Primary CTA: Browse extensions"
+   },
+   "secondary-cta": {
+    "x": 0.5097439236111111,
+    "y": 0.44677083333333334,
+    "w": 0.11627604166666666,
+    "h": 0.05555555555555555,
+    "label": "Secondary CTA: Go to dashboard"
+   },
+   "sub": {
+    "x": 0.26666666666666666,
+    "y": 0.32677083333333334,
+    "w": 0.4666666666666667,
+    "h": 0.08,
+    "label": "No workflows to build, no code, no maintenance. Install from Zoho Marketplace an"
+   }
+  },
+  "desktop-full": {
+   "header": {
+    "x": 0,
+    "y": 0.0050858232676414495,
+    "w": 1,
+    "h": 0.015257469802924348,
+    "label": "Header: CRM Workbench Integrations Pricing Docs Request Contact Sign"
+   },
+   "h1": {
+    "x": 0.2806640625,
+    "y": 0.0542487815215088,
+    "w": 0.43866102430555554,
+    "h": 0.023329889807162534,
+    "label": "H1: Connect your tools to Zoho CRM in minutes."
+   },
+   "primary-cta": {
+    "x": 0.3739691840277778,
+    "y": 0.1055506993006993,
+    "w": 0.12744140625,
+    "h": 0.010595465140919686,
+    "label": "Primary CTA: Browse extensions"
+   },
+   "secondary-cta": {
+    "x": 0.5097439236111111,
+    "y": 0.1055506993006993,
+    "w": 0.11627604166666666,
+    "h": 0.010595465140919686,
+    "label": "Secondary CTA: Go to dashboard"
+   },
+   "h2-1": {
+    "x": 0.1181,
+    "y": 0.16022329942784488,
+    "w": 0.4666666666666667,
+    "h": 0.0105259324009324,
+    "label": "H2: Extensions for Zoho CRM"
+   },
+   "h2-2": {
+    "x": 0.1181,
+    "y": 0.3945254556050011,
+    "w": 0.4666666666666667,
+    "h": 0.0210518648018648,
+    "label": "H2: Three steps from catalog to sync."
+   },
+   "h2-3": {
+    "x": 0.1181,
+    "y": 0.5147508741258742,
+    "w": 0.34258897569444446,
+    "h": 0.0210518648018648,
+    "label": "H2: Three plans per integration."
+   },
+   "h2-4": {
+    "x": 0.1181,
+    "y": 0.6591339531680441,
+    "w": 0.4666666666666667,
+    "h": 0.0105259324009324,
+    "label": "H2: Before you start"
+   },
+   "h2-5": {
+    "x": 0.2333,
+    "y": 0.82223458359822,
+    "w": 0.5333333333333333,
+    "h": 0.021965723670269124,
+    "label": "H2: Start with one integration. Add the rest when you need them."
+   },
+   "h2-6": {
+    "x": 0.4216,
+    "y": 0.9262092074592074,
+    "w": 0.04104817708333333,
+    "h": 0.003327638270820089,
+    "label": "H2: PRODUCT"
+   },
+   "h2-7": {
+    "x": 0.5899,
+    "y": 0.9262092074592074,
+    "w": 0.04194878472222222,
+    "h": 0.003327638270820089,
+    "label": "H2: COMPANY"
+   },
+   "h2-8": {
+    "x": 0.7581,
+    "y": 0.9262092074592074,
+    "w": 0.026009114583333333,
+    "h": 0.003327638270820089,
+    "label": "H2: LEGAL"
+   }
+  },
+  "section-integrations": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.10431491181664419,
+    "w": 0.4666666666666667,
+    "h": 0.046263546967789046,
+    "label": "H2: Extensions for Zoho CRM"
+   },
+   "h3-1": {
+    "x": 0.13541666666666666,
+    "y": 0.4160226540321439,
+    "w": 0.2125,
+    "h": 0.026078727954161048,
+    "label": "H3: Gong"
+   },
+   "h3-2": {
+    "x": 0.39375,
+    "y": 0.4160226540321439,
+    "w": 0.2125,
+    "h": 0.026078727954161048,
+    "label": "H3: Calendly"
+   },
+   "h3-3": {
+    "x": 0.6520833333333333,
+    "y": 0.4160226540321439,
+    "w": 0.2125,
+    "h": 0.026078727954161048,
+    "label": "H3: Clay"
+   },
+   "h3-4": {
+    "x": 0.13541666666666666,
+    "y": 0.7010258952454753,
+    "w": 0.2125,
+    "h": 0.026078727954161048,
+    "label": "H3: QuickBooks Online"
+   },
+   "h3-5": {
+    "x": 0.39375,
+    "y": 0.7010258952454753,
+    "w": 0.2125,
+    "h": 0.026078727954161048,
+    "label": "H3: QuickBooks"
+   },
+   "h3-6": {
+    "x": 0.6520833333333333,
+    "y": 0.7010258952454753,
+    "w": 0.2125,
+    "h": 0.026078727954161048,
+    "label": "H3: Twilio SMS"
+   },
+   "btn-1": {
+    "x": 0.7935438368055555,
+    "y": 0.10431491181664419,
+    "w": 0.08840060763888889,
+    "h": 0.0372553256488015,
+    "label": "Button: All extensions"
+   },
+   "btn-2": {
+    "x": 0.15557725694444444,
+    "y": 0.2586189031659576,
+    "w": 0.1377495659722222,
+    "h": 0.029804260519041195,
+    "label": "Button: Conversation intelligence"
+   },
+   "btn-3": {
+    "x": 0.2988823784722222,
+    "y": 0.2586189031659576,
+    "w": 0.07352430555555556,
+    "h": 0.029804260519041195,
+    "label": "Button: Enrichment"
+   },
+   "btn-4": {
+    "x": 0.37796223958333336,
+    "y": 0.2586189031659576,
+    "w": 0.0734592013888889,
+    "h": 0.029804260519041195,
+    "label": "Button: Accounting"
+   },
+   "btn-5": {
+    "x": 0.4569769965277778,
+    "y": 0.2586189031659576,
+    "w": 0.05797526041666667,
+    "h": 0.029804260519041195,
+    "label": "Button: Support"
+   },
+   "btn-6": {
+    "x": 0.5205078125,
+    "y": 0.2586189031659576,
+    "w": 0.11302083333333333,
+    "h": 0.029804260519041195,
+    "label": "Button: Sales and marketing"
+   },
+   "btn-7": {
+    "x": 0.6390842013888889,
+    "y": 0.2586189031659576,
+    "w": 0.047200520833333336,
+    "h": 0.029804260519041195,
+    "label": "Button: Other"
+   },
+   "filters": {
+    "x": 0.11805555555555555,
+    "y": 0.2586189031659576,
+    "w": 0.7638888888888888,
+    "h": 0.029804260519041195,
+    "label": "All Conversation intelligence Enrichment Accounting Support Sales and marketing "
+   },
+   "status": {
+    "x": 0.27412109375,
+    "y": 0.3638651981238218,
+    "w": 0.07379557291666666,
+    "h": 0.02421596167172097,
+    "label": "In development"
+   },
+   "action": {
+    "x": 0.13541666666666666,
+    "y": 0.5650439566273499,
+    "w": 0.2125,
+    "h": 0.0223531953892809,
+    "label": "Get early access"
+   }
+  },
+  "section-how-it-works": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.2538142643616571,
+    "w": 0.4666666666666667,
+    "h": 0.17510320017484982,
+    "label": "H2: Three steps from catalog to sync."
+   },
+   "h3-1": {
+    "x": 0.11805555555555555,
+    "y": 0.654530143969091,
+    "w": 0.23448350694444445,
+    "h": 0.04935277362587777,
+    "label": "H3: Find an extension"
+   },
+   "h3-2": {
+    "x": 0.39212239583333336,
+    "y": 0.654530143969091,
+    "w": 0.21504991319444444,
+    "h": 0.04935277362587777,
+    "label": "H3: Install from Zoho Marketplace"
+   },
+   "h3-3": {
+    "x": 0.6467556423611112,
+    "y": 0.654530143969091,
+    "w": 0.2351779513888889,
+    "h": 0.04935277362587777,
+    "label": "H3: Manage it in your dashboard"
+   },
+   "steps": {
+    "x": 0.11805555555555555,
+    "y": 0.6051773703432133,
+    "w": 0.7638888888888888,
+    "h": 0.19741109450351108,
+    "label": "01 Find an extension Browse the catalog or search for the tool you want to conne"
+   },
+   "lede": {
+    "x": 0.11805555555555555,
+    "y": 0.4641694456978482,
+    "w": 0.4666666666666667,
+    "h": 0.05640316985814602,
+    "label": "The same path for every integration."
+   }
+  },
+  "section-pricing": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.21134698478301708,
+    "w": 0.34258897569444446,
+    "h": 0.14580556958012397,
+    "label": "H2: Three plans per integration."
+   },
+   "btn-1": {
+    "x": 0.11805555555555555,
+    "y": 0.7622342751972572,
+    "w": 0.08707682291666667,
+    "h": 0.07338436971632538,
+    "label": "Button: See pricing"
+   }
+  },
+  "section-faq": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.17962458461814806,
+    "w": 0.4666666666666667,
+    "h": 0.061960346625552595,
+    "label": "H2: Before you start"
+   }
+  },
+  "section-start": {
+   "h2": {
+    "x": 0.23333333333333334,
+    "y": 0.20525752488747492,
+    "w": 0.5333333333333333,
+    "h": 0.1899662974474761,
+    "label": "H2: Start with one integration. Add the rest when you need them."
+   },
+   "btn-1": {
+    "x": 0.3739691840277778,
+    "y": 0.5931507213335875,
+    "w": 0.12744140625,
+    "h": 0.09163282361047988,
+    "label": "Button: Browse extensions"
+   }
+  },
+  "mobile-hero": {
+   "header": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.07582938388625593,
+    "label": "Header: Get started"
+   },
+   "h1": {
+    "x": 0.041025641025641026,
+    "y": 0.13270142180094788,
+    "w": 0.9179487179487179,
+    "h": 0.20829013625592416,
+    "label": "H1: Connect your tools to Zoho CRM in minutes."
+   },
+   "primary-cta": {
+    "x": 0.2647035256410256,
+    "y": 0.5637403732227488,
+    "w": 0.47055288461538464,
+    "h": 0.05924170616113744,
+    "label": "Primary CTA: Browse extensions"
+   },
+   "secondary-cta": {
+    "x": 0.28533653846153845,
+    "y": 0.6372000888625592,
+    "w": 0.42932692307692305,
+    "h": 0.05924170616113744,
+    "label": "Secondary CTA: Go to dashboard"
+   }
+  },
+  "mobile-full": {
+   "header": {
+    "x": 0,
+    "y": 0.004615384615384616,
+    "w": 1,
+    "h": 0.012307692307692308,
+    "label": "Header: Get started"
+   },
+   "h1": {
+    "x": 0.041025641025641026,
+    "y": 0.038461538461538464,
+    "w": 0.9179487179487179,
+    "h": 0.033807091346153846,
+    "label": "H1: Connect your tools to Zoho CRM in minutes."
+   },
+   "primary-cta": {
+    "x": 0.2647035256410256,
+    "y": 0.10842247596153846,
+    "w": 0.47055288461538464,
+    "h": 0.009615384615384616,
+    "label": "Primary CTA: Browse extensions"
+   },
+   "secondary-cta": {
+    "x": 0.28533653846153845,
+    "y": 0.12034555288461539,
+    "w": 0.42932692307692305,
+    "h": 0.009615384615384616,
+    "label": "Secondary CTA: Go to dashboard"
+   },
+   "h2-1": {
+    "x": 0.041,
+    "y": 0.1576532451923077,
+    "w": 0.9179487179487179,
+    "h": 0.006228966346153846,
+    "label": "H2: Extensions for Zoho CRM"
+   },
+   "h2-2": {
+    "x": 0.041,
+    "y": 0.6200360576923077,
+    "w": 0.9179487179487179,
+    "h": 0.012457932692307692,
+    "label": "H2: Three steps from catalog to sync."
+   },
+   "h2-3": {
+    "x": 0.041,
+    "y": 0.7601862980769231,
+    "w": 0.9179487179487179,
+    "h": 0.012457932692307692,
+    "label": "H2: Three plans per integration."
+   },
+   "h2-4": {
+    "x": 0.041,
+    "y": 0.9655288461538462,
+    "w": 0.9179487179487179,
+    "h": 0.006228966346153846,
+    "label": "H2: Before you start"
+   }
+  }
+ }
+}

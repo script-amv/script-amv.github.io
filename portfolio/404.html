@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex">
+<title>Page not found — Dmitrii Shostak</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315171C'/%3E%3Ccircle cx='50' cy='44' r='3' fill='%23C2361A'/%3E%3C/svg%3E">
+<style>
+  /* Inline on purpose: this page can be served at any path. */
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    background: #FFFFFF;
+    color: #15171C;
+    font: 400 17px/1.6 "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { width: 100%; max-width: 1336px; margin: 0 auto; padding: 0 20px; }
+  header { box-shadow: 0 1px 0 #E4E2DA; }
+  header .wrap { display: flex; align-items: center; height: 64px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 700; font-size: 16px; letter-spacing: -0.015em; color: inherit; text-decoration: none; }
+  .logo { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: #15171C; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: -0.03em; }
+  main { display: grid; align-content: center; padding: 64px 0 96px; }
+  .sheet { position: relative; max-width: 640px; }
+  .eyebrow { margin: 0; font: 400 13px/1.4 "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; color: #4A4D55; }
+  h1 { margin: 16px 0 0; font-size: clamp(44px, 2.38rem + 1.52vw, 60px); line-height: 0.95; font-weight: 700; letter-spacing: -0.045em; text-wrap: balance; }
+  p.lead { margin: 20px 0 0; max-width: 44ch; font-size: 19px; line-height: 1.55; color: #4A4D55; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 12px; border: 1px solid #15171C; background: #15171C; color: #fff; font-family: inherit; font-size: 16px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; text-decoration: none; transition: background-color 150ms cubic-bezier(.2,.7,.2,1); }
+  .btn:hover { background: #2A2D35; border-color: #2A2D35; }
+  .btn:active { transform: scale(.98); }
+  .btn--ghost { background: #fff; color: #15171C; border-color: #D8D6CF; }
+  .btn--ghost:hover { background: #fff; border-color: #696C74; }
+  :focus-visible { outline: 2px solid #C2361A; outline-offset: 3px; }
+  /* one plate-style crop frame around the number, the site's signature detail */
+  .code { position: relative; display: inline-block; margin-bottom: 40px; padding: 10px 14px; font: 500 13px/1 "IBM Plex Mono", ui-monospace, Menlo, monospace; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4D55; }
+  .code::before { content: ""; position: absolute; inset: -8px; --c: #696C74;
+    background:
+      linear-gradient(var(--c), var(--c)) left top / 12px 1px no-repeat,
+      linear-gradient(var(--c), var(--c)) left top / 1px 12px no-repeat,
+      linear-gradient(var(--c), var(--c)) right top / 12px 1px no-repeat,
+      linear-gradient(var(--c), var(--c)) right top / 1px 12px no-repeat,
+      linear-gradient(var(--c), var(--c)) left bottom / 12px 1px no-repeat,
+      linear-gradient(var(--c), var(--c)) left bottom / 1px 12px no-repeat,
+      linear-gradient(var(--c), var(--c)) right bottom / 12px 1px no-repeat,
+      linear-gradient(var(--c), var(--c)) right bottom / 1px 12px no-repeat; }
+  footer .in { padding-block: 24px; border-top: 1px solid #E4E2DA; font: 400 13px/1.5 "IBM Plex Mono", ui-monospace, Menlo, monospace; color: #4A4D55; }
+  footer a { color: inherit; }
+  @media (min-width: 640px) { .wrap { padding: 0 32px; } }
+  @media (min-width: 960px) { .wrap { padding: 0 48px; } header .wrap { height: 72px; } }
+  @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><a class="brand" href="./" data-home><span class="logo" aria-hidden="true">DS</span>Dmitrii Shostak</a></div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="sheet">
+      <p class="code">Error 404</p>
+      <p class="eyebrow">page not found</p>
+      <h1>This sheet isn’t in the set.</h1>
+      <p class="lead">The link may be old or mistyped. The five case studies, the design system and my contact details are all on the home page.</p>
+      <div class="row">
+        <a class="btn" href="./" data-home>Back to the portfolio <span aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="mailto:dmitshostak@gmail.com">Email me</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap"><p class="in" style="margin:0">Dmitrii Shostak · Web &amp; product designer · Tokyo · <a href="mailto:dmitshostak@gmail.com">dmitshostak@gmail.com</a></p></div>
+</footer>
+<script>
+  (function () {
+    var seg = location.pathname.split('/').filter(Boolean)[0];
+    var home = location.protocol.indexOf('http') === 0 && seg && seg.indexOf('.') < 0 ? location.origin + '/' + seg + '/' : './';
+    document.querySelectorAll('[data-home]').forEach(function (a) { a.href = home; });
+    // Load the family's typeface from the same base, if it is there.
+    if (home !== './' && window.FontFace && document.fonts) {
+      [['Manrope', 'manrope-latin-wght-normal', '200 800'], ['IBM Plex Mono', 'ibm-plex-mono-latin-400-normal', '400'], ['IBM Plex Mono', 'ibm-plex-mono-latin-500-normal', '500']].forEach(function (f) {
+        new FontFace(f[0], 'url(' + home + 'assets/fonts/' + f[1] + '.woff2)', { weight: f[2] })
+          .load().then(function (ff) { document.fonts.add(ff); }).catch(function () {});
+      });
+    }
+  })();
+</script>
+</body>
+</html>

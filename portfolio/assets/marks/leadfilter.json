@@ -1,0 +1,573 @@
+{
+ "slug": "leadfilter",
+ "url": "https://leadfilter.zsetup.com/",
+ "captured": "2026-12-14",
+ "images": {
+  "desktop-hero": {
+   "src": "shots/leadfilter/desktop-hero-2880.webp",
+   "w": 1440,
+   "h": 900,
+   "srcset": [
+    "shots/leadfilter/desktop-hero-800.webp 800w",
+    "shots/leadfilter/desktop-hero-1600.webp 1600w",
+    "shots/leadfilter/desktop-hero-2880.webp 2880w"
+   ]
+  },
+  "desktop-full": {
+   "src": "shots/leadfilter/desktop-full-1600.webp",
+   "w": 1440,
+   "h": 7000,
+   "srcset": [
+    "shots/leadfilter/desktop-full-800.webp 800w",
+    "shots/leadfilter/desktop-full-1600.webp 1600w"
+   ]
+  },
+  "section-product": {
+   "src": "shots/leadfilter/section-product-1400.webp",
+   "w": 1440,
+   "h": 861,
+   "srcset": [
+    "shots/leadfilter/section-product-700.webp 700w",
+    "shots/leadfilter/section-product-1400.webp 1400w"
+   ],
+   "h2": "The noise that should never crowd your pipeline."
+  },
+  "section-triage": {
+   "src": "shots/leadfilter/section-triage-2520.webp",
+   "w": 1440,
+   "h": 913,
+   "srcset": [
+    "shots/leadfilter/section-triage-700.webp 700w",
+    "shots/leadfilter/section-triage-1400.webp 1400w",
+    "shots/leadfilter/section-triage-2520.webp 2520w"
+   ],
+   "h2": "Three verdicts. Never a black box."
+  },
+  "section-how": {
+   "src": "shots/leadfilter/section-how-1400.webp",
+   "w": 1440,
+   "h": 736,
+   "srcset": [
+    "shots/leadfilter/section-how-700.webp 700w",
+    "shots/leadfilter/section-how-1400.webp 1400w"
+   ],
+   "h2": "One request. A clear answer."
+  },
+  "section-api": {
+   "src": "shots/leadfilter/section-api-2520.webp",
+   "w": 1440,
+   "h": 739,
+   "srcset": [
+    "shots/leadfilter/section-api-700.webp 700w",
+    "shots/leadfilter/section-api-1400.webp 1400w",
+    "shots/leadfilter/section-api-2520.webp 2520w"
+   ],
+   "h2": "A response shape you can route on."
+  },
+  "section-dashboard": {
+   "src": "shots/leadfilter/section-dashboard-1400.webp",
+   "w": 1440,
+   "h": 1093,
+   "srcset": [
+    "shots/leadfilter/section-dashboard-700.webp 700w",
+    "shots/leadfilter/section-dashboard-1400.webp 1400w"
+   ],
+   "h2": "Operational visibility, in one place."
+  },
+  "section-zoho-waitlist": {
+   "src": "shots/leadfilter/section-zoho-waitlist-1400.webp",
+   "w": 1440,
+   "h": 615,
+   "srcset": [
+    "shots/leadfilter/section-zoho-waitlist-700.webp 700w",
+    "shots/leadfilter/section-zoho-waitlist-1400.webp 1400w"
+   ],
+   "h2": "LeadFilter for Zoho CRM is live."
+  },
+  "section-pricing": {
+   "src": "shots/leadfilter/section-pricing-1400.webp",
+   "w": 1440,
+   "h": 938,
+   "srcset": [
+    "shots/leadfilter/section-pricing-700.webp 700w",
+    "shots/leadfilter/section-pricing-1400.webp 1400w"
+   ],
+   "h2": "Simple plans, based on lead checks."
+  },
+  "section-faq": {
+   "src": "shots/leadfilter/section-faq-1400.webp",
+   "w": 1440,
+   "h": 882,
+   "srcset": [
+    "shots/leadfilter/section-faq-700.webp 700w",
+    "shots/leadfilter/section-faq-1400.webp 1400w"
+   ],
+   "h2": "Good questions."
+  },
+  "mobile-hero": {
+   "src": "shots/leadfilter/mobile-hero-780.webp",
+   "w": 390,
+   "h": 844,
+   "srcset": [
+    "shots/leadfilter/mobile-hero-390.webp 390w",
+    "shots/leadfilter/mobile-hero-780.webp 780w"
+   ],
+   "thumb": {
+    "src": "shots/leadfilter/mobile-hero-thumb.webp",
+    "srcset": [
+     "shots/leadfilter/mobile-hero-thumb.webp 96w",
+     "shots/leadfilter/mobile-hero-thumb-2x.webp 192w"
+    ],
+    "w": 96
+   }
+  },
+  "mobile-full": {
+   "src": "shots/leadfilter/mobile-full-780.webp",
+   "w": 390,
+   "h": 5200,
+   "srcset": [
+    "shots/leadfilter/mobile-full-390.webp 390w",
+    "shots/leadfilter/mobile-full-780.webp 780w"
+   ]
+  }
+ },
+ "marks": {
+  "desktop-hero": {
+   "header": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.08,
+    "label": "Header: LeadFilter AI Product How it works API Pricing FAQ Blog Cont"
+   },
+   "h1": {
+    "x": 0.1736111111111111,
+    "y": 0.24222222222222223,
+    "w": 0.6527777777777778,
+    "h": 0.15413194444444445,
+    "label": "H1: Screen inbound leads before they hit your pipeline."
+   },
+   "primary-cta": {
+    "x": 0.38448350694444444,
+    "y": 0.5296875,
+    "w": 0.11561414930555555,
+    "h": 0.057777777777777775,
+    "label": "Primary CTA: Start screening"
+   },
+   "secondary-cta": {
+    "x": 0.5084309895833333,
+    "y": 0.5296875,
+    "w": 0.10708550347222222,
+    "h": 0.057777777777777775,
+    "label": "Secondary CTA: View API docs"
+   },
+   "table": {
+    "x": 0.125,
+    "y": 0.6985763888888888,
+    "w": 0.75,
+    "h": 0.3014236111111111,
+    "label": "Check history Test console api.leadfilter.zsetup.com LEAD MESSAGE VERDICT SCORE "
+   },
+   "pill-spam": {
+    "x": 0.6309353298611111,
+    "y": 0.8580208333333333,
+    "w": 0.07561848958333334,
+    "h": 0.02666666666666667,
+    "label": "likely_spam"
+   },
+   "pill-legit": {
+    "x": 0.6284830729166667,
+    "y": 0.9269097222222222,
+    "w": 0.08053385416666667,
+    "h": 0.02666666666666667,
+    "label": "likely_legit"
+   }
+  },
+  "desktop-full": {
+   "header": {
+    "x": 0,
+    "y": 0.0034285714285714284,
+    "w": 1,
+    "h": 0.010285714285714285,
+    "label": "Header: LeadFilter AI Product How it works API Pricing FAQ Blog Cont"
+   },
+   "h1": {
+    "x": 0.1736111111111111,
+    "y": 0.04485714285714286,
+    "w": 0.6527777777777778,
+    "h": 0.019816964285714285,
+    "label": "H1: Screen inbound leads before they hit your pipeline."
+   },
+   "primary-cta": {
+    "x": 0.38448350694444444,
+    "y": 0.08181696428571429,
+    "w": 0.11561414930555555,
+    "h": 0.0074285714285714285,
+    "label": "Primary CTA: Start screening"
+   },
+   "secondary-cta": {
+    "x": 0.5084309895833333,
+    "y": 0.08181696428571429,
+    "w": 0.10708550347222222,
+    "h": 0.0074285714285714285,
+    "label": "Secondary CTA: View API docs"
+   },
+   "h2-1": {
+    "x": 0.1181,
+    "y": 0.17781696428571428,
+    "w": 0.4666666666666667,
+    "h": 0.014191964285714285,
+    "label": "H2: The noise that should never crowd your pipeline."
+   },
+   "h2-2": {
+    "x": 0.2667,
+    "y": 0.3008660714285714,
+    "w": 0.4666666666666667,
+    "h": 0.014191964285714285,
+    "label": "H2: Three verdicts. Never a black box."
+   },
+   "h2-3": {
+    "x": 0.1181,
+    "y": 0.43134375,
+    "w": 0.4666666666666667,
+    "h": 0.007095982142857143,
+    "label": "H2: One request. A clear answer."
+   },
+   "h2-4": {
+    "x": 0.1181,
+    "y": 0.54384375,
+    "w": 0.36527777777777776,
+    "h": 0.014191964285714285,
+    "label": "H2: A response shape you can route on."
+   },
+   "h2-5": {
+    "x": 0.1181,
+    "y": 0.6420111607142858,
+    "w": 0.4666666666666667,
+    "h": 0.014191964285714285,
+    "label": "H2: Operational visibility, in one place."
+   },
+   "h2-6": {
+    "x": 0.1181,
+    "y": 0.7983459821428571,
+    "w": 0.3363064236111111,
+    "h": 0.014191964285714285,
+    "label": "H2: LeadFilter for Zoho CRM is live."
+   },
+   "h2-7": {
+    "x": 0.2333,
+    "y": 0.886109375,
+    "w": 0.5333333333333333,
+    "h": 0.007095982142857143,
+    "label": "H2: Simple plans, based on lead checks."
+   }
+  },
+  "section-product": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.16718059219080877,
+    "w": 0.4666666666666667,
+    "h": 0.11533574274621985,
+    "label": "H2: The noise that should never crowd your pipeline."
+   }
+  },
+  "section-triage": {
+   "h2": {
+    "x": 0.26666666666666666,
+    "y": 0.15766239226403195,
+    "w": 0.4666666666666667,
+    "h": 0.10876925889916614,
+    "label": "H2: Three verdicts. Never a black box."
+   },
+   "h3-1": {
+    "x": 0.13541666666666666,
+    "y": 0.5434357153493098,
+    "w": 0.21064453125,
+    "h": 0.03065657627356177,
+    "label": "H3: Looks real."
+   },
+   "h3-2": {
+    "x": 0.3946723090277778,
+    "y": 0.5434357153493098,
+    "w": 0.21064453125,
+    "h": 0.03065657627356177,
+    "label": "H3: Not sure yet."
+   },
+   "h3-3": {
+    "x": 0.6539279513888889,
+    "y": 0.5434357153493098,
+    "w": 0.21065538194444444,
+    "h": 0.03065657627356177,
+    "label": "H3: Almost certainly junk."
+   },
+   "lane-review": {
+    "x": 0.3773111979166667,
+    "y": 0.4459915979083456,
+    "w": 0.24536675347222223,
+    "h": 0.37006867073085276,
+    "label": "needs_review Not sure yet. Ambiguous or low-confidence Ambiguous signals — parti"
+   },
+   "review-note": {
+    "x": 0.11805555555555555,
+    "y": 0.8467168449127601,
+    "w": 0.7638888888888888,
+    "h": 0.03065657627356177,
+    "label": "needs_review is a feature, not a fallback. When LeadFilter isn't confident, it s"
+   }
+  },
+  "section-how": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.19573940560467165,
+    "w": 0.4666666666666667,
+    "h": 0.06751905060951076,
+    "label": "H2: One request. A clear answer."
+   },
+   "h3-1": {
+    "x": 0.11805555555555555,
+    "y": 0.48074668466381754,
+    "w": 0.23448350694444445,
+    "h": 0.038060439978686154,
+    "label": "H3: Send the lead text"
+   },
+   "h3-2": {
+    "x": 0.39212239583333336,
+    "y": 0.48074668466381754,
+    "w": 0.21504991319444444,
+    "h": 0.038060439978686154,
+    "label": "H3: Get a screening result"
+   },
+   "h3-3": {
+    "x": 0.6467556423611112,
+    "y": 0.48074668466381754,
+    "w": 0.2351779513888889,
+    "h": 0.038060439978686154,
+    "label": "H3: Route, review, keep the trail"
+   }
+  },
+  "section-api": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.26499069688768606,
+    "w": 0.36527777777777776,
+    "h": 0.13442997293640055,
+    "label": "H2: A response shape you can route on."
+   },
+   "btn-1": {
+    "x": 0.8244900173611112,
+    "y": 0.16305818673883626,
+    "w": 0.04564887152777778,
+    "h": 0.04330175913396482,
+    "label": "Button: Copy"
+   },
+   "response": {
+    "x": 0.53125,
+    "y": 0.5006765899864682,
+    "w": 0.3150173611111111,
+    "h": 0.31393775372124494,
+    "label": "// 200 OK { \"request_id\": \"lfreq_...\", \"score\": 94, \"verdict\": \"likely_spam\", \"c"
+   }
+  },
+  "section-dashboard": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.13170603213627183,
+    "w": 0.4666666666666667,
+    "h": 0.09086229951415108,
+    "label": "H2: Operational visibility, in one place."
+   },
+   "h3-1": {
+    "x": 0.29375,
+    "y": 0.36616449168788595,
+    "w": 0.08365885416666667,
+    "h": 0.025609506248719525,
+    "label": "H3: Check history"
+   },
+   "h3-2": {
+    "x": 0.11805555555555555,
+    "y": 0.7841482186759153,
+    "w": 0.18055555555555555,
+    "h": 0.01829250446337109,
+    "label": "H3: Test console"
+   },
+   "h3-3": {
+    "x": 0.3125,
+    "y": 0.7841482186759153,
+    "w": 0.18055555555555555,
+    "h": 0.01829250446337109,
+    "label": "H3: API keys"
+   },
+   "h3-4": {
+    "x": 0.5069444444444444,
+    "y": 0.7841482186759153,
+    "w": 0.18055555555555555,
+    "h": 0.01829250446337109,
+    "label": "H3: Check history"
+   },
+   "h3-5": {
+    "x": 0.7013888888888888,
+    "y": 0.7841482186759153,
+    "w": 0.18055555555555555,
+    "h": 0.01829250446337109,
+    "label": "H3: Business context"
+   }
+  },
+  "section-zoho-waitlist": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.23564055227645023,
+    "w": 0.3363064236111111,
+    "h": 0.16144424907043864,
+    "label": "H2: LeadFilter for Zoho CRM is live."
+   },
+   "btn-1": {
+    "x": 0.11805555555555555,
+    "y": 0.6571019624795236,
+    "w": 0.20207248263888888,
+    "h": 0.08125536285394835,
+    "label": "Button: Install from Zoho Marketplace"
+   }
+  },
+  "section-pricing": {
+   "h2": {
+    "x": 0.23333333333333334,
+    "y": 0.1534899783834947,
+    "w": 0.5333333333333333,
+    "h": 0.05294538208345591,
+    "label": "H2: Simple plans, based on lead checks."
+   },
+   "h3-1": {
+    "x": 0.13819444444444445,
+    "y": 0.378045683520719,
+    "w": 0.20508897569444445,
+    "h": 0.025581663063915783,
+    "label": "H3: Starter"
+   },
+   "h3-2": {
+    "x": 0.39745008680555555,
+    "y": 0.378045683520719,
+    "w": 0.20508897569444445,
+    "h": 0.025581663063915783,
+    "label": "H3: Growth"
+   },
+   "h3-3": {
+    "x": 0.6567057291666667,
+    "y": 0.378045683520719,
+    "w": 0.20509982638888888,
+    "h": 0.025581663063915783,
+    "label": "H3: Business"
+   },
+   "btn-1": {
+    "x": 0.13819444444444445,
+    "y": 0.5784353775213926,
+    "w": 0.20508897569444445,
+    "h": 0.05329513138315788,
+    "label": "Button: Get started"
+   },
+   "btn-2": {
+    "x": 0.39745008680555555,
+    "y": 0.5784353775213926,
+    "w": 0.20508897569444445,
+    "h": 0.05329513138315788,
+    "label": "Button: Start free trial"
+   },
+   "btn-3": {
+    "x": 0.6567057291666667,
+    "y": 0.5784353775213926,
+    "w": 0.20509982638888888,
+    "h": 0.05329513138315788,
+    "label": "Button: Get started"
+   }
+  },
+  "section-faq": {
+   "h2": {
+    "x": 0.11805555555555555,
+    "y": 0.16332604415247393,
+    "w": 0.4666666666666667,
+    "h": 0.05633826978740393,
+    "label": "H2: Good questions."
+   }
+  },
+  "mobile-hero": {
+   "header": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.07582938388625593,
+    "label": "Header: Start screening"
+   },
+   "h1": {
+    "x": 0.041025641025641026,
+    "y": 0.2187870260663507,
+    "w": 0.9179487179487179,
+    "h": 0.13051688388625593,
+    "label": "H1: Screen inbound leads before they hit your pipeline."
+   },
+   "primary-cta": {
+    "x": 0.041025641025641026,
+    "y": 0.5151806872037915,
+    "w": 0.9179487179487179,
+    "h": 0.05924170616113744,
+    "label": "Primary CTA: Start screening"
+   },
+   "secondary-cta": {
+    "x": 0.041025641025641026,
+    "y": 0.5886404028436019,
+    "w": 0.9179487179487179,
+    "h": 0.05924170616113744,
+    "label": "Secondary CTA: View API docs"
+   }
+  },
+  "mobile-full": {
+   "header": {
+    "x": 0,
+    "y": 0.004615384615384616,
+    "w": 1,
+    "h": 0.012307692307692308,
+    "label": "Header: Start screening"
+   },
+   "h1": {
+    "x": 0.041025641025641026,
+    "y": 0.05243389423076923,
+    "w": 0.9179487179487179,
+    "h": 0.021183894230769232,
+    "label": "H1: Screen inbound leads before they hit your pipeline."
+   },
+   "primary-cta": {
+    "x": 0.041025641025641026,
+    "y": 0.10054086538461539,
+    "w": 0.9179487179487179,
+    "h": 0.009615384615384616,
+    "label": "Primary CTA: Start screening"
+   },
+   "secondary-cta": {
+    "x": 0.041025641025641026,
+    "y": 0.11246394230769231,
+    "w": 0.9179487179487179,
+    "h": 0.009615384615384616,
+    "label": "Secondary CTA: View API docs"
+   },
+   "h2-1": {
+    "x": 0.041,
+    "y": 0.2328485576923077,
+    "w": 0.9179487179487179,
+    "h": 0.012457932692307692,
+    "label": "H2: The noise that should never crowd your pipeline."
+   },
+   "h2-2": {
+    "x": 0.041,
+    "y": 0.5303064903846154,
+    "w": 0.9179487179487179,
+    "h": 0.012457932692307692,
+    "label": "H2: Three verdicts. Never a black box."
+   },
+   "h2-3": {
+    "x": 0.041,
+    "y": 0.8369951923076923,
+    "w": 0.9179487179487179,
+    "h": 0.012457932692307692,
+    "label": "H2: One request. A clear answer."
+   }
+  }
+ }
+}

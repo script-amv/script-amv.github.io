@@ -1,0 +1,412 @@
+{
+ "slug": "zsetup",
+ "url": "https://zsetup.com/",
+ "captured": "2026-12-14",
+ "images": {
+  "desktop-hero": {
+   "src": "shots/zsetup/desktop-hero-1600.webp",
+   "w": 1440,
+   "h": 900,
+   "srcset": [
+    "shots/zsetup/desktop-hero-800.webp 800w",
+    "shots/zsetup/desktop-hero-1600.webp 1600w"
+   ]
+  },
+  "desktop-full": {
+   "src": "shots/zsetup/desktop-full-1600.webp",
+   "w": 1440,
+   "h": 7000,
+   "srcset": [
+    "shots/zsetup/desktop-full-800.webp 800w",
+    "shots/zsetup/desktop-full-1600.webp 1600w"
+   ]
+  },
+  "section-services": {
+   "src": "shots/zsetup/section-services-2520.webp",
+   "w": 1440,
+   "h": 3140,
+   "srcset": [
+    "shots/zsetup/section-services-700.webp 700w",
+    "shots/zsetup/section-services-1400.webp 1400w",
+    "shots/zsetup/section-services-2520.webp 2520w"
+   ],
+   "h2": "We implement Zoho We implement integrate optimise support Zoho Zoho with your tools your Zoho your business"
+  },
+  "section-products": {
+   "src": "shots/zsetup/section-products-2520.webp",
+   "w": 1440,
+   "h": 1376,
+   "srcset": [
+    "shots/zsetup/section-products-700.webp 700w",
+    "shots/zsetup/section-products-1400.webp 1400w",
+    "shots/zsetup/section-products-2520.webp 2520w"
+   ],
+   "h2": "We also build tools for Zoho"
+  },
+  "section-about": {
+   "src": "shots/zsetup/section-about-1400.webp",
+   "w": 1440,
+   "h": 3520,
+   "srcset": [
+    "shots/zsetup/section-about-700.webp 700w",
+    "shots/zsetup/section-about-1400.webp 1400w"
+   ],
+   "h2": "We have been authorised Zoho partners for 10 years and are trusted by 300+ businesses, with 500+ projects delivered, 1,000+ workflows automated, 50+ platforms connected, and a 5/5 client rating."
+  },
+  "section-contact": {
+   "src": "shots/zsetup/section-contact-1400.webp",
+   "w": 1440,
+   "h": 1476,
+   "srcset": [
+    "shots/zsetup/section-contact-700.webp 700w",
+    "shots/zsetup/section-contact-1400.webp 1400w"
+   ],
+   "h2": "hello@zsetup.com"
+  },
+  "mobile-hero": {
+   "src": "shots/zsetup/mobile-hero-780.webp",
+   "w": 390,
+   "h": 844,
+   "srcset": [
+    "shots/zsetup/mobile-hero-390.webp 390w",
+    "shots/zsetup/mobile-hero-780.webp 780w"
+   ],
+   "thumb": {
+    "src": "shots/zsetup/mobile-hero-thumb.webp",
+    "srcset": [
+     "shots/zsetup/mobile-hero-thumb.webp 96w",
+     "shots/zsetup/mobile-hero-thumb-2x.webp 192w"
+    ],
+    "w": 96
+   }
+  },
+  "mobile-full": {
+   "src": "shots/zsetup/mobile-full-780.webp",
+   "w": 390,
+   "h": 5200,
+   "srcset": [
+    "shots/zsetup/mobile-full-390.webp 390w",
+    "shots/zsetup/mobile-full-780.webp 780w"
+   ]
+  }
+ },
+ "marks": {
+  "desktop-hero": {
+   "header": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.07222222222222222,
+    "label": "Header: zsetup Services Products About Contact Blog Support Email us"
+   },
+   "h1": {
+    "x": 0.1730251736111111,
+    "y": 0.17888888888888888,
+    "w": 0.6539388020833333,
+    "h": 0.06755208333333333,
+    "label": "H1: Zoho, set up around your business."
+   },
+   "primary-cta": {
+    "x": 0.5085720486111112,
+    "y": 0.36786458333333333,
+    "w": 0.056651475694444446,
+    "h": 0.04,
+    "label": "Primary CTA (filled): Email us"
+   },
+   "secondary-cta": {
+    "x": 0.43477647569444444,
+    "y": 0.36786458333333333,
+    "w": 0.06685112847222222,
+    "h": 0.04,
+    "label": "Secondary CTA (outline): Explore"
+   }
+  },
+  "desktop-full": {
+   "header": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.009285714285714286,
+    "label": "Header: zsetup Services Products About Contact Blog Support Email us"
+   },
+   "h1": {
+    "x": 0.1730251736111111,
+    "y": 0.023,
+    "w": 0.6539388020833333,
+    "h": 0.008685267857142857,
+    "label": "H1: Zoho, set up around your business."
+   },
+   "primary-cta": {
+    "x": 0.43477647569444444,
+    "y": 0.047296875,
+    "w": 0.06685112847222222,
+    "h": 0.005142857142857143,
+    "label": "Primary CTA: Explore"
+   },
+   "secondary-cta": {
+    "x": 0.5085720486111112,
+    "y": 0.047296875,
+    "w": 0.056651475694444446,
+    "h": 0.005142857142857143,
+    "label": "Secondary CTA: Email us"
+   },
+   "h2-1": {
+    "x": 0.0444,
+    "y": 0.22772767857142856,
+    "w": 0.26328125,
+    "h": 0.015714285714285715,
+    "label": "H2: We implement Zoho We implement integrate optimise support Zoho Zoho with your tools your Zoho your business"
+   },
+   "h2-2": {
+    "x": 0.0444,
+    "y": 0.6535066964285714,
+    "w": 0.3611111111111111,
+    "h": 0.007857142857142858,
+    "label": "H2: We also build tools for Zoho"
+   },
+   "h2-3": {
+    "x": 0.0444,
+    "y": 0.8635,
+    "w": 0.9111111111111111,
+    "h": 0.023571428571428573,
+    "label": "H2: We have been authorised Zoho partners for 10 years and are trusted by 300+ businesses, with 500+ projects delivered, 1,000+ workflows automated, 50+ platforms connected, and a 5/5 client rating."
+   }
+  },
+  "section-services": {
+   "h2": {
+    "x": 0.044444444444444446,
+    "y": 0.4755075636942675,
+    "w": 0.26328125,
+    "h": 0.03503184713375796,
+    "label": "H2: We integrate Zoho with your tools We implement integrate optimise support Zoho Zoho with your tools your Zoho your business"
+   },
+   "btn-1": {
+    "x": 0.35367393493652344,
+    "y": 0.04983452474995024,
+    "w": 0.07396723429361979,
+    "h": 0.010882898804488455,
+    "label": "Button: HS HubSpot"
+   },
+   "btn-2": {
+    "x": 0.42917217678493924,
+    "y": 0.04983452474995024,
+    "w": 0.08845206366644966,
+    "h": 0.010882898804488455,
+    "label": "Button: QB QuickBooks"
+   },
+   "btn-3": {
+    "x": 0.5191552480061848,
+    "y": 0.04983452474995024,
+    "w": 0.05784373813205295,
+    "h": 0.010882898804488455,
+    "label": "Button: KP Keap"
+   },
+   "btn-4": {
+    "x": 0.5785299513075087,
+    "y": 0.04983452474995024,
+    "w": 0.09169353908962674,
+    "h": 0.010882898804488455,
+    "label": "Button: XL Spreadsheet"
+   },
+   "btn-5": {
+    "x": 0.34453125,
+    "y": 0.2824940286624204,
+    "w": 0.10817057291666667,
+    "h": 0.033499203821656054,
+    "label": "Button: Gmail"
+   },
+   "btn-6": {
+    "x": 0.4652018229166667,
+    "y": 0.2824940286624204,
+    "w": 0.1081814236111111,
+    "h": 0.033499203821656054,
+    "label": "Button: WhatsApp"
+   },
+   "btn-7": {
+    "x": 0.5858832465277778,
+    "y": 0.2824940286624204,
+    "w": 0.10817057291666667,
+    "h": 0.033499203821656054,
+    "label": "Button: QuickBooks"
+   },
+   "btn-8": {
+    "x": 0.7065538194444444,
+    "y": 0.2824940286624204,
+    "w": 0.1081814236111111,
+    "h": 0.033499203821656054,
+    "label": "Button: Stripe"
+   },
+   "btn-9": {
+    "x": 0.8272352430555555,
+    "y": 0.2824940286624204,
+    "w": 0.10817057291666667,
+    "h": 0.033499203821656054,
+    "label": "Button: Slack"
+   },
+   "btn-10": {
+    "x": 0.34453125,
+    "y": 0.3217257165605096,
+    "w": 0.10817057291666667,
+    "h": 0.033499203821656054,
+    "label": "Button: Outlook"
+   },
+   "btn-11": {
+    "x": 0.4652018229166667,
+    "y": 0.3217257165605096,
+    "w": 0.1081814236111111,
+    "h": 0.033499203821656054,
+    "label": "Button: CRM"
+   },
+   "btn-12": {
+    "x": 0.5858832465277778,
+    "y": 0.3217257165605096,
+    "w": 0.10817057291666667,
+    "h": 0.033499203821656054,
+    "label": "Button: Books"
+   }
+  },
+  "section-products": {
+   "h2": {
+    "x": 0.044444444444444446,
+    "y": 0.3281590661337209,
+    "w": 0.3611111111111111,
+    "h": 0.03997093023255814,
+    "label": "H2: We also build tools for Zoho"
+   },
+   "h3-1": {
+    "x": 0.08333333333333333,
+    "y": 0.4378974382267442,
+    "w": 0.32222222222222224,
+    "h": 0.02005359738372093,
+    "label": "H3: LeadFilter AI"
+   },
+   "h3-2": {
+    "x": 0.08333333333333333,
+    "y": 0.5180096293604651,
+    "w": 0.32222222222222224,
+    "h": 0.02005359738372093,
+    "label": "H3: Zoho CRM AI Assistant"
+   },
+   "h3-3": {
+    "x": 0.08333333333333333,
+    "y": 0.598121820494186,
+    "w": 0.32222222222222224,
+    "h": 0.02005359738372093,
+    "label": "H3: Zoho CRM DevTools"
+   }
+  },
+  "section-about": {
+   "h2": {
+    "x": 0.044444444444444446,
+    "y": 0.45951704545454547,
+    "w": 0.9111111111111111,
+    "h": 0.046875,
+    "label": "H2: We have been authorised Zoho partners for 10 years and are trusted by 300+ businesses, with 500+ projects delivered, 1,000+ workflows automated, 50+ platforms connected, and a 5/5 client rating."
+   }
+  },
+  "section-contact": {
+   "h2": {
+    "x": 0.044444444444444446,
+    "y": 0.651782689701897,
+    "w": 0.9111111111111111,
+    "h": 0.12417428861788618,
+    "label": "H2: hello@zsetup.com"
+   }
+  },
+  "mobile-hero": {
+   "header": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.07701421800947868,
+    "label": "Header: zsetup Support Email us"
+   },
+   "h1": {
+    "x": 0.04202724358974359,
+    "y": 0.1528436018957346,
+    "w": 0.9159054487179488,
+    "h": 0.09667505924170616,
+    "label": "H1: Zoho, set up around your business."
+   },
+   "primary-cta": {
+    "x": 0.5316506410256411,
+    "y": 0.39397585900473936,
+    "w": 0.2091746794871795,
+    "h": 0.04265402843601896,
+    "label": "Primary CTA (filled): Email us"
+   },
+   "secondary-cta": {
+    "x": 0.2591746794871795,
+    "y": 0.39397585900473936,
+    "w": 0.2468349358974359,
+    "h": 0.04265402843601896,
+    "label": "Secondary CTA (outline): Explore"
+   }
+  },
+  "mobile-full": {
+   "header": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.0125,
+    "label": "Header: zsetup Support Email us"
+   },
+   "h1": {
+    "x": 0.04202724358974359,
+    "y": 0.02480769230769231,
+    "w": 0.9159054487179488,
+    "h": 0.01569110576923077,
+    "label": "H1: Zoho, set up around your business."
+   },
+   "primary-cta": {
+    "x": 0.2591746794871795,
+    "y": 0.0639453125,
+    "w": 0.2468349358974359,
+    "h": 0.006923076923076923,
+    "label": "Primary CTA: Explore"
+   },
+   "secondary-cta": {
+    "x": 0.5316506410256411,
+    "y": 0.0639453125,
+    "w": 0.2091746794871795,
+    "h": 0.006923076923076923,
+    "label": "Secondary CTA: Email us"
+   },
+   "h2-1": {
+    "x": 0.041,
+    "y": 0.18048076923076922,
+    "w": 0.9179487179487179,
+    "h": 0.01730769230769231,
+    "label": "H2: We implement Zoho"
+   },
+   "h2-2": {
+    "x": 0.041,
+    "y": 0.29923076923076924,
+    "w": 0.9179487179487179,
+    "h": 0.01730769230769231,
+    "label": "H2: We integrate Zoho with your tools"
+   },
+   "h2-3": {
+    "x": 0.041,
+    "y": 0.4179807692307692,
+    "w": 0.9179487179487179,
+    "h": 0.01730769230769231,
+    "label": "H2: We optimise your Zoho"
+   },
+   "h2-4": {
+    "x": 0.041,
+    "y": 0.5367307692307692,
+    "w": 0.9179487179487179,
+    "h": 0.01730769230769231,
+    "label": "H2: We support your business"
+   },
+   "h2-5": {
+    "x": 0.041,
+    "y": 0.6756340144230769,
+    "w": 0.9179487179487179,
+    "h": 0.01730769230769231,
+    "label": "H2: We also build tools for Zoho"
+   }
+  }
+ }
+}

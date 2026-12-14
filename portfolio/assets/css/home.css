@@ -1,0 +1,275 @@
+/* ==========================================================================
+   home.css — home page layout only (index.html). Uses tokens.css + site.css.
+   Breakpoints: < 640 phone (rows in hero, family plate in System),
+   640–1199 stacked hero (text over a full-width plate), 1200+ split 5/7.
+   ========================================================================== */
+
+/* Hero ------------------------------------------------------------------- */
+/* Grid areas: eyebrow · name · pitch (lead + buttons) · meta · plate · parts · rows.
+   < 640 one column with the rows; 640–1199 one column with the plate;
+   1200+ 4/8: name over the trace table on the left, pitch over the phones on the right. */
+
+.hero { padding-block: var(--s24) var(--s48); }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 1fr); }
+.hero__grid > * { min-width: 0; }
+.hero__name { margin-top: var(--s16); }
+.hero__pitch .lead { margin-top: var(--s12); max-width: 40rem; }
+.hero__btns { margin-top: 20px; }
+.hero__meta { margin-top: var(--s12); }
+.nw { white-space: nowrap; }
+.family__screen > picture { display: contents; }
+.family__screen > picture > img { width: 100%; height: 100%; object-fit: cover; object-position: top; font-size: 0; }
+
+.hero__plate, .hero__parts { display: none; }
+.hero__parts .parts { margin-top: 0; }
+.hero__hint { margin-top: var(--s16); max-width: 40rem; }
+.hero__hint a { color: var(--ink); text-decoration-color: var(--rule); text-underline-offset: 0.25em; white-space: nowrap; }
+.hero__hint a:hover { text-decoration-color: currentColor; }
+
+/* family plate head line: one mono spec row over the phones */
+.family__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px var(--s16);
+  margin-bottom: var(--s16);
+  color: var(--ink-2);
+}
+
+.hero__rows { margin-top: var(--s32); }
+.hero__rows .eyebrow { margin-bottom: var(--s12); }
+
+@media (max-width: 639.98px) {
+  .hero__rows .rows__link { min-height: 88px; padding-block: 10px; }
+  .hero__rows .rows__img { height: 76px; }
+  .hero__rows .rows__name { font-size: 21px; margin-top: 2px; }
+}
+
+/* 640–1199: one column; the plate and the trace table join the hero */
+@media (min-width: 640px) {
+  .hero { padding-block: var(--s48) var(--s64); }
+  .hero__pitch .lead { margin-top: var(--s16); }
+  .hero__btns { margin-top: var(--s24); }
+  .hero__meta { margin-top: var(--s16); }
+  .hero__plate, .hero__parts { display: block; }
+  .hero__plate { margin-top: var(--s48); }
+  .hero__parts { margin-top: var(--s48); }
+  .hero__rows { display: none; }
+}
+@media (min-width: 960px) and (max-width: 1199.98px) {
+  .hero { padding-top: var(--s32); }
+  .hero__plate { margin-top: var(--s32); }
+  .hero__pitch .lead { max-width: 46rem; }
+}
+
+/* 1200+: 4/8 — the name and the trace table left, the pitch and the phones right */
+@media (min-width: 1200px) {
+  .hero { padding-block: var(--s32) var(--s96); }
+  .hero__grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--gutter);
+    grid-template-rows: auto auto auto 1fr;
+  }
+  .hero__eyebrow { grid-column: 1 / span 4; grid-row: 1; }
+  .hero__meta    { grid-column: 5 / -1; grid-row: 1; margin-top: 0; align-self: end; }
+  .hero__name    { grid-column: 1 / span 4; grid-row: 2; margin-top: var(--s16); }
+  .hero__pitch   { grid-column: 5 / -1; grid-row: 2; margin-top: var(--s16); }
+  .hero__pitch .lead { margin-top: 4px; max-width: 46rem; }
+  .hero__btns    { grid-column: 1 / span 4; grid-row: 3; margin-top: var(--s32); }
+  .hero__parts   { grid-column: 1 / span 4; grid-row: 4; margin-top: var(--s32); padding-right: var(--s8); }
+  .hero__plate   { grid-column: 5 / -1; grid-row: 3 / span 2; margin-top: var(--s32); }
+  .hero__eyebrow, .hero__meta { line-height: var(--lh-spec); }
+
+  /* the trace table, compact: part + five dots on one line, the spec under it */
+  .hero__parts .parts thead,
+  .hero__parts .parts tbody { display: block; }
+  .hero__parts .parts thead tr,
+  .hero__parts .parts tbody tr {
+    display: grid;
+    grid-template-columns: 30px minmax(0, 1fr) repeat(5, 20px);
+    column-gap: 4px;
+    align-items: start;
+    border-bottom: 1px solid var(--rule);
+  }
+  .hero__parts .parts th,
+  .hero__parts .parts td { border: 0 !important; width: auto !important; padding: 0 !important; }
+  .hero__parts .parts thead tr { padding: 8px 0; }
+  .hero__parts .parts thead .parts__spec { display: none; }
+  .hero__parts .parts tbody tr { padding: 12px 8px 12px 0; }
+  .hero__parts .parts .parts__spec { grid-column: 2 / -1; grid-row: 2; padding-top: 4px !important; font-size: 14px; line-height: 1.4; }
+  .hero__parts .parts .parts__spec small { font-size: 12.5px; }
+  .hero__parts .parts .parts__btn { font-size: 15px; }
+  .hero__parts .parts__legend { gap: 4px var(--s16); }
+
+  .hero .family { --gap: 16px; }
+  .hero .family__domain { font-size: 11px; }
+  .hero .family__name { font-size: 13px; min-height: 2.6em; }
+  .hero .family__cap { margin-top: 14px; }
+  .hero .family__note { font-size: 11px; }
+}
+/* short laptop screens (1280×720 and similar): pull the hero up so the phones end above the fold */
+@media (min-width: 1200px) and (max-height: 820px) {
+  .hero { padding-top: var(--s24); }
+  .hero__name { font-size: 3.25rem; }
+  .hero__btns, .hero__plate { margin-top: var(--s24); }
+  .hero__parts { margin-top: var(--s24); }
+  .hero__hint { display: none; }
+}
+
+/* Selected work ---------------------------------------------------------- */
+
+@media (min-width: 960px) {
+  .case-card__body { align-self: stretch; }
+}
+
+/* System ----------------------------------------------------------------- */
+
+.system { display: grid; row-gap: var(--s32); }
+.system__head { margin-bottom: 0; }
+.system__family { min-width: 0; }
+.system__table { min-width: 0; }
+.parts--full { margin-top: 0; }
+.parts--full .parts__val .dot { width: 10px; height: 10px; margin: 0 7px 0 0; vertical-align: -1px; }
+.parts--full td.parts__val.is-override { font-weight: 500; }
+.system .parts__legend .ditto { margin-right: 2px; }
+
+.system__notes { display: grid; gap: var(--s24); margin-top: var(--s32); }
+.system__notes > div { display: grid; gap: var(--s8); padding-top: var(--s16); border-top: 1px solid var(--rule); }
+.system__notes p:not(.label) { font-size: var(--fs-note); line-height: var(--lh-note); color: var(--ink-2); max-width: 46ch; }
+.system__notes code { color: var(--ink); }
+
+@media (min-width: 640px) {
+  .system__family { display: none; }
+  .system__notes { grid-template-columns: 1fr 1fr; column-gap: var(--gutter); }
+}
+@media (min-width: 1200px) {
+  .system { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); align-items: start; }
+  .system__head { grid-column: 1 / span 4; position: sticky; top: calc(var(--hdr-h) + var(--s32)); }
+  .system__table { grid-column: 5 / -1; }
+}
+
+/* How I work ------------------------------------------------------------- */
+
+.steps { display: grid; gap: var(--s16); counter-reset: none; }
+.step {
+  display: grid;
+  align-content: start;
+  gap: var(--s12);
+  padding: var(--s24);
+  border: 1px solid var(--rule-2);
+  border-radius: var(--r-card);
+  background: var(--sheet);
+}
+.step p:not(.step__n) { color: var(--ink-2); max-width: 46ch; text-wrap: pretty; }
+.step .h3 { margin-top: var(--s8); }
+.how__credits { display: flex; flex-wrap: wrap; gap: 4px var(--s24); margin-top: var(--s32); padding-top: var(--s16); border-top: 1px solid var(--rule); color: var(--ink-2); }
+.how__credits > span:first-child { color: var(--ink); font-weight: 500; }
+@media (min-width: 640px) {
+  .step { padding: var(--s32); }
+}
+@media (min-width: 960px) {
+  .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); }
+}
+
+
+/* Earlier ---------------------------------------------------------------- */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--ink);
+}
+.stat {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: var(--s8);
+  padding: var(--s24) var(--s16) var(--s24) 0;
+  border-bottom: 1px solid var(--rule);
+}
+.stat:first-child { grid-column: 1 / -1; }
+.stat dt {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  line-height: var(--lh-label);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: var(--tr-label);
+  color: var(--ink-2);
+}
+.stat dd {
+  font-size: var(--fs-h2);
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: var(--tr-h2);
+  font-variant-numeric: tabular-nums;
+}
+.stat__pre { display: block; margin-bottom: 6px; font-family: var(--font-mono); font-size: var(--fs-mono); line-height: 1; font-weight: 500; letter-spacing: var(--tr-label); text-transform: uppercase; color: var(--ink-2); }
+.stat dd { display: flex; flex-direction: column; justify-content: flex-end; min-height: calc(var(--fs-h2) + 20px); }
+.earlier__text { display: grid; gap: var(--s24); margin-top: var(--s48); }
+.earlier__text > div { display: grid; gap: var(--s8); align-content: start; }
+.earlier__text p:not(.label) { max-width: 46ch; text-wrap: pretty; }
+@media (min-width: 640px) {
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stat:first-child { grid-column: auto; }
+}
+@media (min-width: 960px) {
+  .stats { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .stat { padding-block: var(--s32); border-bottom: 0; }
+  .stat + .stat { padding-left: var(--s24); border-left: 1px solid var(--rule); }
+  .stats { border-bottom: 1px solid var(--rule); }
+  .earlier__text { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--gutter); }
+}
+
+/* About ------------------------------------------------------------------ */
+
+.about { display: grid; row-gap: var(--s48); }
+.about__prose { margin-top: var(--s24); }
+.about__bio .also-built { margin-top: var(--s32); }
+.about__facts { min-width: 0; }
+.about__facts .title-block th { width: 8.5rem; }
+@media (max-width: 639.98px) {
+  .about__facts .title-block,
+  .about__facts .title-block tbody,
+  .about__facts .title-block tr { display: block; }
+  .about__facts .title-block th,
+  .about__facts .title-block td { display: block; width: auto; border: 0; padding: 0; }
+  .about__facts .title-block tr { padding: 12px 0; border-top: 1px solid var(--rule); }
+  .about__facts .title-block tr:last-child { border-bottom: 1px solid var(--rule); }
+  .about__facts .title-block th { margin-bottom: 4px; }
+  .about__facts .title-block { background: transparent; }
+}
+@media (min-width: 960px) {
+  .about { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); align-items: start; }
+  .about__bio { grid-column: 1 / span 4; }
+  .about__facts { grid-column: 5 / -1; }
+}
+
+/* Full system table: site heads read as domains (lowercase), with breathing room */
+.parts--full thead .parts__site { text-transform: none; letter-spacing: 0; font-weight: 500; }
+.parts--full th, .parts--full td.parts__val { padding-right: var(--s12); }
+.parts--full thead th { padding-right: var(--s12); }
+.parts--full td.parts__val.is-override { padding-left: 18px; }
+.parts--full .parts__val.is-override .dot { position: absolute; left: 0; top: 20px; margin: 0; }
+@media (max-width: 639.98px) {
+  .parts--full { min-width: 720px; }
+}
+
+/* System table: even columns, values never split */
+@media (min-width: 640px) {
+  .parts--full { table-layout: fixed; }
+  .parts--full thead .parts__part { width: 18%; }
+}
+.parts--full td.parts__val { white-space: normal; overflow-wrap: break-word; }
+.parts--full .hex { white-space: nowrap; }
+
+/* Case-card figure: the caption is not a link */
+.case-card__media > a { text-decoration: none; color: inherit; }
+
+/* Also built: the same mono label as every other eyebrow */
+.also-built .also-built__label { margin-top: 0;  font-family: var(--font-mono); font-size: var(--fs-mono); line-height: var(--lh-label); font-weight: 500; text-transform: uppercase; letter-spacing: var(--tr-label); color: var(--ink-2); }
+
+/* Family domains below 1200: wrap after the subdomain dot, never truncate */
+@media (max-width: 1199.98px) {
+  .family__domain { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: normal; }
+}

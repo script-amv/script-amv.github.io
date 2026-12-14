@@ -1,0 +1,663 @@
+{
+ "slug": "askincrm",
+ "url": "https://askincrm.com/",
+ "captured": "2026-12-14",
+ "images": {
+  "desktop-hero": {
+   "src": "shots/askincrm/desktop-hero-2880.webp",
+   "w": 1440,
+   "h": 900,
+   "srcset": [
+    "shots/askincrm/desktop-hero-800.webp 800w",
+    "shots/askincrm/desktop-hero-1600.webp 1600w",
+    "shots/askincrm/desktop-hero-2880.webp 2880w"
+   ]
+  },
+  "desktop-full": {
+   "src": "shots/askincrm/desktop-full-1600.webp",
+   "w": 1440,
+   "h": 7000,
+   "srcset": [
+    "shots/askincrm/desktop-full-800.webp 800w",
+    "shots/askincrm/desktop-full-1600.webp 1600w"
+   ]
+  },
+  "section-case-prompts": {
+   "src": "shots/askincrm/section-case-prompts-1400.webp",
+   "w": 1440,
+   "h": 921,
+   "srcset": [
+    "shots/askincrm/section-case-prompts-700.webp 700w",
+    "shots/askincrm/section-case-prompts-1400.webp 1400w"
+   ],
+   "h2": "What would you ask your CRM?"
+  },
+  "section-product": {
+   "src": "shots/askincrm/section-product-1400.webp",
+   "w": 1440,
+   "h": 1191,
+   "srcset": [
+    "shots/askincrm/section-product-700.webp 700w",
+    "shots/askincrm/section-product-1400.webp 1400w"
+   ],
+   "h2": "Ask. Review. Done."
+  },
+  "section-permissions": {
+   "src": "shots/askincrm/section-permissions-2520.webp",
+   "w": 1440,
+   "h": 797,
+   "srcset": [
+    "shots/askincrm/section-permissions-700.webp 700w",
+    "shots/askincrm/section-permissions-1400.webp 1400w",
+    "shots/askincrm/section-permissions-2520.webp 2520w"
+   ],
+   "h2": "You choose how much it can do."
+  },
+  "section-how-it-works": {
+   "src": "shots/askincrm/section-how-it-works-1400.webp",
+   "w": 1440,
+   "h": 835,
+   "srcset": [
+    "shots/askincrm/section-how-it-works-700.webp 700w",
+    "shots/askincrm/section-how-it-works-1400.webp 1400w"
+   ],
+   "h2": "Install. Sign in. Connect Zoho."
+  },
+  "section-ai-clients": {
+   "src": "shots/askincrm/section-ai-clients-1400.webp",
+   "w": 1440,
+   "h": 475,
+   "srcset": [
+    "shots/askincrm/section-ai-clients-700.webp 700w",
+    "shots/askincrm/section-ai-clients-1400.webp 1400w"
+   ],
+   "h2": "Also in your AI client."
+  },
+  "section-zandy": {
+   "src": "shots/askincrm/section-zandy-1400.webp",
+   "w": 1440,
+   "h": 524,
+   "srcset": [
+    "shots/askincrm/section-zandy-700.webp 700w",
+    "shots/askincrm/section-zandy-1400.webp 1400w"
+   ],
+   "h2": "Your CRM, handled while you work."
+  },
+  "section-pricing": {
+   "src": "shots/askincrm/section-pricing-1400.webp",
+   "w": 1440,
+   "h": 1273,
+   "srcset": [
+    "shots/askincrm/section-pricing-700.webp 700w",
+    "shots/askincrm/section-pricing-1400.webp 1400w"
+   ],
+   "h2": "Start with 14 days of Plus. Stay on Free after that."
+  },
+  "section-faq": {
+   "src": "shots/askincrm/section-faq-1400.webp",
+   "w": 1440,
+   "h": 1045,
+   "srcset": [
+    "shots/askincrm/section-faq-700.webp 700w",
+    "shots/askincrm/section-faq-1400.webp 1400w"
+   ],
+   "h2": "Before you connect your CRM"
+  },
+  "mobile-hero": {
+   "src": "shots/askincrm/mobile-hero-780.webp",
+   "w": 390,
+   "h": 844,
+   "srcset": [
+    "shots/askincrm/mobile-hero-390.webp 390w",
+    "shots/askincrm/mobile-hero-780.webp 780w"
+   ],
+   "thumb": {
+    "src": "shots/askincrm/mobile-hero-thumb.webp",
+    "srcset": [
+     "shots/askincrm/mobile-hero-thumb.webp 96w",
+     "shots/askincrm/mobile-hero-thumb-2x.webp 192w"
+    ],
+    "w": 96
+   }
+  },
+  "mobile-full": {
+   "src": "shots/askincrm/mobile-full-780.webp",
+   "w": 390,
+   "h": 5200,
+   "srcset": [
+    "shots/askincrm/mobile-full-390.webp 390w",
+    "shots/askincrm/mobile-full-780.webp 780w"
+   ]
+  }
+ },
+ "marks": {
+  "desktop-hero": {
+   "header": {
+    "x": 0,
+    "y": 0.04,
+    "w": 1,
+    "h": 0.08,
+    "label": "Header: Zoho CRM AI Assistant How it works Zandy Use cases AI client"
+   },
+   "h1": {
+    "x": 0.12361111111111112,
+    "y": 0.40956597222222224,
+    "w": 0.4094184027777778,
+    "h": 0.1564236111111111,
+    "label": "H1: Your Zoho CRM, one request away."
+   },
+   "primary-cta": {
+    "x": 0.12361111111111112,
+    "y": 0.6993229166666667,
+    "w": 0.19730902777777778,
+    "h": 0.05555555555555555,
+    "label": "Primary CTA: Install from Chrome Web Store"
+   },
+   "secondary-cta": {
+    "x": 0.32925347222222223,
+    "y": 0.6993229166666667,
+    "w": 0.1062282986111111,
+    "h": 0.05555555555555555,
+    "label": "Secondary CTA: See how it works"
+   },
+   "panel": {
+    "x": 0.5770833333333333,
+    "y": 0.17,
+    "w": 0.2986111111111111,
+    "h": 0.82,
+    "label": "panel"
+   },
+   "header-install": {
+    "x": 0.8270833333333333,
+    "y": 0.05277777777777778,
+    "w": 0.049305555555555554,
+    "h": 0.05333333333333334,
+    "label": "Install"
+   }
+  },
+  "desktop-full": {
+   "header": {
+    "x": 0,
+    "y": 0.014571428571428572,
+    "w": 1,
+    "h": 0.010285714285714285,
+    "label": "Header: Zoho CRM AI Assistant How it works Zandy Use cases AI client"
+   },
+   "h1": {
+    "x": 0.12361111111111112,
+    "y": 0.07237276785714286,
+    "w": 0.4094184027777778,
+    "h": 0.020111607142857143,
+    "label": "H1: Your Zoho CRM, one request away."
+   },
+   "primary-cta": {
+    "x": 0.12361111111111112,
+    "y": 0.10962723214285715,
+    "w": 0.19730902777777778,
+    "h": 0.007142857142857143,
+    "label": "Primary CTA: Install from Chrome Web Store"
+   },
+   "secondary-cta": {
+    "x": 0.32925347222222223,
+    "y": 0.10962723214285715,
+    "w": 0.1062282986111111,
+    "h": 0.007142857142857143,
+    "label": "Secondary CTA: See how it works"
+   },
+   "h2-1": {
+    "x": 0.2667,
+    "y": 0.17142857142857143,
+    "w": 0.4666666666666667,
+    "h": 0.007542410714285714,
+    "label": "H2: What would you ask your CRM?"
+   },
+   "h2-2": {
+    "x": 0.2667,
+    "y": 0.3029308035714286,
+    "w": 0.4666666666666667,
+    "h": 0.007542410714285714,
+    "label": "H2: Ask. Review. Done."
+   },
+   "h2-3": {
+    "x": 0.1236,
+    "y": 0.47304464285714287,
+    "w": 0.36370442708333334,
+    "h": 0.015084821428571428,
+    "label": "H2: You choose how much it can do."
+   },
+   "h2-4": {
+    "x": 0.2667,
+    "y": 0.5868683035714286,
+    "w": 0.4666666666666667,
+    "h": 0.007542410714285714,
+    "label": "H2: Install. Sign in. Connect Zoho."
+   },
+   "h2-5": {
+    "x": 0.3042,
+    "y": 0.706125,
+    "w": 0.3915798611111111,
+    "h": 0.007542410714285714,
+    "label": "H2: Also in your AI client."
+   },
+   "h2-6": {
+    "x": 0.1236,
+    "y": 0.773953125,
+    "w": 0.34638671875,
+    "h": 0.015084821428571428,
+    "label": "H2: Your CRM, handled while you work."
+   },
+   "h2-7": {
+    "x": 0.2667,
+    "y": 0.8487522321428571,
+    "w": 0.4666666666666667,
+    "h": 0.015084821428571428,
+    "label": "H2: Start with 14 days of Plus. Stay on Free after that."
+   }
+  },
+  "section-case-prompts": {
+   "h2": {
+    "x": 0.26666666666666666,
+    "y": 0.13687975005323103,
+    "w": 0.4666666666666667,
+    "h": 0.057355738520568904,
+    "label": "H2: What would you ask your CRM?"
+   },
+   "h3-1": {
+    "x": 0,
+    "y": 0.36479200252901633,
+    "w": 0.16180555555555556,
+    "h": 0.056490055577523915,
+    "label": "H3: Find leads that are already customers in Zoho CRM"
+   },
+   "h3-2": {
+    "x": 0.2326388888888889,
+    "y": 0.36479200252901633,
+    "w": 0.18472222222222223,
+    "h": 0.08473508336628587,
+    "label": "H3: Find leads missing qualification data in Zoho CRM"
+   },
+   "h3-3": {
+    "x": 0.48819444444444443,
+    "y": 0.36479200252901633,
+    "w": 0.18472222222222223,
+    "h": 0.056490055577523915,
+    "label": "H3: Rate leads by your own rules in Zoho CRM"
+   },
+   "h3-4": {
+    "x": 0.74375,
+    "y": 0.36479200252901633,
+    "w": 0.18472222222222223,
+    "h": 0.056490055577523915,
+    "label": "H3: Find Zoho CRM deals with no next step"
+   },
+   "btn-1": {
+    "x": 0.20094401041666668,
+    "y": 0.9560025301026815,
+    "w": 0.047037760416666664,
+    "h": 0.04399706251710997,
+    "label": "Button: Sales"
+   },
+   "btn-2": {
+    "x": 0.2535373263888889,
+    "y": 0.9560025301026815,
+    "w": 0.06924913194444444,
+    "h": 0.04399706251710997,
+    "label": "Button: Marketing"
+   },
+   "btn-3": {
+    "x": 0.3283420138888889,
+    "y": 0.9560025301026815,
+    "w": 0.10962456597222223,
+    "h": 0.04399706251710997,
+    "label": "Button: Quotes and orders"
+   },
+   "btn-4": {
+    "x": 0.4435221354166667,
+    "y": 0.9560025301026815,
+    "w": 0.07398003472222223,
+    "h": 0.04399706251710997,
+    "label": "Button: Customers"
+   },
+   "btn-5": {
+    "x": 0.5230577256944444,
+    "y": 0.9560025301026815,
+    "w": 0.11291232638888889,
+    "h": 0.04399706251710997,
+    "label": "Button: Sales management"
+   },
+   "btn-6": {
+    "x": 0.6415256076388889,
+    "y": 0.9560025301026815,
+    "w": 0.07817925347222222,
+    "h": 0.04399706251710997,
+    "label": "Button: Data quality"
+   },
+   "btn-7": {
+    "x": 0.7252604166666666,
+    "y": 0.9560025301026815,
+    "w": 0.07378472222222222,
+    "h": 0.04399706251710997,
+    "label": "Button: CRM setup"
+   }
+  },
+  "section-product": {
+   "h2": {
+    "x": 0.26666666666666666,
+    "y": 0.10581148592077406,
+    "w": 0.4666666666666667,
+    "h": 0.044337426950185464,
+    "label": "H2: Ask. Review. Done."
+   },
+   "h3-1": {
+    "x": 0.14027777777777778,
+    "y": 0.243862408958034,
+    "w": 0.3375,
+    "h": 0.02594113438310644,
+    "label": "H3: Ask in plain English"
+   },
+   "h3-2": {
+    "x": 0.5222222222222223,
+    "y": 0.2720473136899068,
+    "w": 0.1537109375,
+    "h": 0.02594113438310644,
+    "label": "H3: Review the change"
+   },
+   "h3-3": {
+    "x": 0.5222222222222223,
+    "y": 0.493747569904862,
+    "w": 0.1537109375,
+    "h": 0.02594113438310644,
+    "label": "H3: Done, in your CRM"
+   },
+   "h3-4": {
+    "x": 0.14097222222222222,
+    "y": 0.7287529906440812,
+    "w": 0.7180555555555556,
+    "h": 0.025193210933517635,
+    "label": "H3: What it will never do"
+   }
+  },
+  "section-permissions": {
+   "h2": {
+    "x": 0.12361111111111112,
+    "y": 0.15813927803144212,
+    "w": 0.36370442708333334,
+    "h": 0.1325279316637507,
+    "label": "H2: You choose how much it can do."
+   },
+   "h3-1": {
+    "x": 0.5646701388888888,
+    "y": 0.3365754500066519,
+    "w": 0.29434678819444443,
+    "h": 0.045182650866126314,
+    "label": "H3: Jane Doe"
+   },
+   "btn-1": {
+    "x": 0.12361111111111112,
+    "y": 0.43625575137493317,
+    "w": 0.36370442708333334,
+    "h": 0.141058510277798,
+    "label": "Button: Chat-only Reads and answers. Never writes."
+   },
+   "btn-2": {
+    "x": 0.12361111111111112,
+    "y": 0.5873548507340925,
+    "w": 0.36370442708333334,
+    "h": 0.141058510277798,
+    "label": "Button: Approve each write Default Every change waits for your OK."
+   },
+   "btn-3": {
+    "x": 0.12361111111111112,
+    "y": 0.738453950093252,
+    "w": 0.36370442708333334,
+    "h": 0.141058510277798,
+    "label": "Button: Full access Writes run, then show what changed."
+   },
+   "btn-4": {
+    "x": 0.5646701388888888,
+    "y": 0.688251004686445,
+    "w": 0.06061197916666667,
+    "h": 0.060243534488168424,
+    "label": "Button: Approve"
+   },
+   "btn-5": {
+    "x": 0.6308376736111111,
+    "y": 0.6869959310512748,
+    "w": 0.05260416666666667,
+    "h": 0.06275368175850878,
+    "label": "Button: Reject"
+   }
+  },
+  "section-how-it-works": {
+   "h2": {
+    "x": 0.26666666666666666,
+    "y": 0.15093489794524895,
+    "w": 0.4666666666666667,
+    "h": 0.0632451661901037,
+    "label": "H2: Install. Sign in. Connect Zoho."
+   },
+   "h3-1": {
+    "x": 0.14027777777777778,
+    "y": 0.34785777260819095,
+    "w": 0.3375,
+    "h": 0.037003756601904414,
+    "label": "H3: Install the extension"
+   },
+   "h3-2": {
+    "x": 0.5222222222222223,
+    "y": 0.38806215762634505,
+    "w": 0.1537109375,
+    "h": 0.037003756601904414,
+    "label": "H3: Sign in"
+   },
+   "h3-3": {
+    "x": 0.5222222222222223,
+    "y": 0.7043067057021049,
+    "w": 0.1537109375,
+    "h": 0.037003756601904414,
+    "label": "H3: Connect Zoho CRM"
+   },
+   "btn-1": {
+    "x": 0.14027777777777778,
+    "y": 0.7987533196693327,
+    "w": 0.11484375,
+    "h": 0.05749900874104722,
+    "label": "Button: Add to Chrome"
+   }
+  },
+  "section-ai-clients": {
+   "h2": {
+    "x": 0.30421006944444445,
+    "y": 0.2653765714610665,
+    "w": 0.3915798611111111,
+    "h": 0.11119883866157536,
+    "label": "H2: Also in your AI client."
+   },
+   "btn-1": {
+    "x": 0.4288302951388889,
+    "y": 0.6208903489280682,
+    "w": 0.14232855902777777,
+    "h": 0.10109583674707295,
+    "label": "Button: Connect an AI client"
+   }
+  },
+  "section-zandy": {
+   "h2": {
+    "x": 0.12361111111111112,
+    "y": 0.24064446880598322,
+    "w": 0.34638671875,
+    "h": 0.20167104665064914,
+    "label": "H2: Your CRM, handled while you work."
+   },
+   "btn-1": {
+    "x": 0.12361111111111112,
+    "y": 0.721157518993724,
+    "w": 0.09886067708333333,
+    "h": 0.09549383682777113,
+    "label": "Button: Meet Zandy"
+   },
+   "btn-2": {
+    "x": 0.23080512152777777,
+    "y": 0.721157518993724,
+    "w": 0.09448784722222223,
+    "h": 0.09549383682777113,
+    "label": "Button: Hire Zandy"
+   }
+  },
+  "section-pricing": {
+   "h2": {
+    "x": 0.26666666666666666,
+    "y": 0.09898003431307857,
+    "w": 0.4666666666666667,
+    "h": 0.08294978570037016,
+    "label": "H2: Start with 14 days of Plus. Stay on Free after that."
+   },
+   "h3-1": {
+    "x": 0.14097222222222222,
+    "y": 0.30526208499085616,
+    "w": 0.20508897569444445,
+    "h": 0.02356667483644728,
+    "label": "H3: Plus"
+   },
+   "h3-2": {
+    "x": 0.39745008680555555,
+    "y": 0.30526208499085616,
+    "w": 0.20508897569444445,
+    "h": 0.02356667483644728,
+    "label": "H3: Pro"
+   },
+   "h3-3": {
+    "x": 0.6539279513888889,
+    "y": 0.30526208499085616,
+    "w": 0.20509982638888888,
+    "h": 0.02356667483644728,
+    "label": "H3: Max"
+   },
+   "h3-4": {
+    "x": 0.14027777777777778,
+    "y": 0.7596202112516732,
+    "w": 0.5694444444444444,
+    "h": 0.02356667483644728,
+    "label": "H3: Free"
+   },
+   "btn-1": {
+    "x": 0.14097222222222222,
+    "y": 0.4846756714931217,
+    "w": 0.20508897569444445,
+    "h": 0.0392777913940788,
+    "label": "Button: Try Plus"
+   },
+   "btn-2": {
+    "x": 0.39745008680555555,
+    "y": 0.4846756714931217,
+    "w": 0.20508897569444445,
+    "h": 0.037706679738315645,
+    "label": "Button: Get Pro"
+   },
+   "btn-3": {
+    "x": 0.6539279513888889,
+    "y": 0.4846756714931217,
+    "w": 0.20509982638888888,
+    "h": 0.0392777913940788,
+    "label": "Button: Get Max"
+   },
+   "btn-4": {
+    "x": 0.7263888888888889,
+    "y": 0.8265397483393351,
+    "w": 0.13333333333333333,
+    "h": 0.0392777913940788,
+    "label": "Button: Start free"
+   }
+  },
+  "section-faq": {
+   "h2": {
+    "x": 0.12361111111111112,
+    "y": 0.12059758977102729,
+    "w": 0.4666666666666667,
+    "h": 0.05053314184477942,
+    "label": "H2: Before you connect your CRM"
+   }
+  },
+  "mobile-hero": {
+   "header": {
+    "x": 0,
+    "y": 0.04265402843601896,
+    "w": 1,
+    "h": 0.07582938388625593,
+    "label": "Header: Install"
+   },
+   "h1": {
+    "x": 0.03076923076923077,
+    "y": 0.1943127962085308,
+    "w": 0.9384615384615385,
+    "h": 0.33360485781990523,
+    "label": "H1: Your Zoho CRM, one request away."
+   },
+   "primary-cta": {
+    "x": 0.03076923076923077,
+    "y": 0.7080124407582938,
+    "w": 0.9384615384615385,
+    "h": 0.05687203791469194,
+    "label": "Primary CTA: Install from Chrome Web Store"
+   },
+   "secondary-cta": {
+    "x": 0.03076923076923077,
+    "y": 0.7791024881516587,
+    "w": 0.9384615384615385,
+    "h": 0.05924170616113744,
+    "label": "Secondary CTA: See how it works"
+   }
+  },
+  "mobile-full": {
+   "header": {
+    "x": 0,
+    "y": 0.019615384615384614,
+    "w": 1,
+    "h": 0.012307692307692308,
+    "label": "Header: Install"
+   },
+   "h1": {
+    "x": 0.03076923076923077,
+    "y": 0.05653846153846154,
+    "w": 0.9384615384615385,
+    "h": 0.05414663461538462,
+    "label": "H1: Your Zoho CRM, one request away."
+   },
+   "primary-cta": {
+    "x": 0.03076923076923077,
+    "y": 0.1399158653846154,
+    "w": 0.9384615384615385,
+    "h": 0.009230769230769232,
+    "label": "Primary CTA: Install from Chrome Web Store"
+   },
+   "secondary-cta": {
+    "x": 0.03076923076923077,
+    "y": 0.15145432692307692,
+    "w": 0.9384615384615385,
+    "h": 0.009615384615384616,
+    "label": "Secondary CTA: See how it works"
+   },
+   "h2-1": {
+    "x": 0,
+    "y": 0.3322235576923077,
+    "w": 1,
+    "h": 0.020306490384615385,
+    "label": "H2: What would you ask your CRM?"
+   },
+   "h2-2": {
+    "x": 0.0308,
+    "y": 0.5313521634615385,
+    "w": 0.9384615384615385,
+    "h": 0.020306490384615385,
+    "label": "H2: Ask. Review. Done."
+   },
+   "h2-3": {
+    "x": 0.0308,
+    "y": 0.9206760817307692,
+    "w": 0.9384615384615385,
+    "h": 0.020306490384615385,
+    "label": "H2: You choose how much it can do."
+   }
+  }
+ }
+}
